@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { Menu, X, ChevronRight, Phone, ArrowRight, MapPin } from "lucide-react";
+import { Menu, X, ChevronRight, ArrowRight, MapPin } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { NAV_LINKS, BRAND_LOGOS, SITE_CONFIG } from "@/lib/constants";
 import { ThemeToggle } from "./ThemeToggle";
@@ -123,16 +123,8 @@ export function MobileMenu({ items = NAV_LINKS }: MobileMenuProps) {
                 </ul>
               </nav>
 
-              {/* Bottom Actions: Phone & CTA */}
+              {/* Bottom Actions: CTA & Address */}
               <div className="p-6 border-t border-[#F0EBE3] dark:border-[#221D16] bg-[#FAF8F5] dark:bg-[#15130F] space-y-3.5">
-                <a
-                  href={`tel:${SITE_CONFIG.contact.phone.replace(/\s+/g, "")}`}
-                  className="w-full h-11 bg-white dark:bg-[#1C1813] border border-[#EBE6DC] dark:border-[#2C261E] text-[#2C2C2C] dark:text-[#E0D9CD] font-semibold text-xs rounded-md flex items-center justify-center gap-2 hover:bg-[#F5F1EB] dark:hover:bg-[#252019] transition-colors"
-                >
-                  <Phone className="w-4 h-4 text-[#8C6E2E] dark:text-[#D4AF37]" />
-                  <span>{SITE_CONFIG.contact.displayPhone}</span>
-                </a>
-
                 <Link
                   href="/#enquiry"
                   onClick={handleClose}

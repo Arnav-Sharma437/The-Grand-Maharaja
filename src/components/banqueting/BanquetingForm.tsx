@@ -10,7 +10,7 @@ export function BanquetingForm() {
     phone: "",
     eventDate: "",
     eventType: "Wedding Reception",
-    guestCount: "80 – 120 Guests",
+    guestCount: "50",
     serviceNeeded: "Leicester Banqueting Suite + Royal Catering",
     dietarySanctum: "Standard Pure Vegetarian + Jain Options",
     specialRequests: "",
@@ -190,28 +190,19 @@ export function BanquetingForm() {
               htmlFor="banquet-guests"
               className="block text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#555555] dark:text-[#A8A194] font-sans mb-1.5"
             >
-              ESTIMATED GUESTS
+              ESTIMATED GUESTS *
             </label>
-            <select
+            <input
               id="banquet-guests"
+              type="number"
+              min="1"
+              max="5000"
+              required
+              placeholder="50"
               value={formData.guestCount}
               onChange={(e) => setFormData({ ...formData, guestCount: e.target.value })}
-              className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] cursor-pointer"
-            >
-              <option value="30 – 50 Guests">30 – 50 Guests</option>
-              <option value="50 – 80 Guests (Full Banquet Suite - Approx 80 Max)">
-                50 – 80 Guests (Full Banquet Suite - Approx 80 Max)
-              </option>
-              <option value="80 – 150 Guests (UK Outdoor Catering)">
-                80 – 150 Guests (UK Outdoor Catering)
-              </option>
-              <option value="150 – 300 Guests (UK Outdoor Catering)">
-                150 – 300 Guests (UK Outdoor Catering)
-              </option>
-              <option value="300+ Guests (Grand Outdoor Feast)">
-                300+ Guests (Grand Outdoor Feast)
-              </option>
-            </select>
+              className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] placeholder-[#A8A29E] dark:placeholder-[#666] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] focus:bg-white dark:focus:bg-[#161310] focus:ring-1 focus:ring-[#9B7B34] transition-all"
+            />
           </div>
         </div>
 

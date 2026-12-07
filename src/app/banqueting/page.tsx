@@ -154,7 +154,7 @@ const CELEBRATIONS = [
   {
     title: "Indian Weddings & Receptions",
     description: "Opulent settings with bespoke stage decor, mandap staging, and silver-service catering.",
-    image: "/images/gallery/gallery-dining-hall-742.jpg",
+    image: "/images/hero/hero-grand-maharaja-at-dusk.png",
   },
   {
     title: "Sanji, Mehndi & Sangeet Nights",
@@ -164,12 +164,12 @@ const CELEBRATIONS = [
   {
     title: "Milestone Birthdays & Anniversaries",
     description: "Intimate family banqueting or private celebratory galas tailored with personalized menus.",
-    image: "/images/gallery/gallery-interior-738.jpg",
+    image: "/images/hero/hero-slider-dining-experience-3.jpg",
   },
   {
     title: "Baby Showers & Srimant Ceremonies",
     description: "Traditional rituals accompanied by sacred pure vegetarian and Jain auspicious feasts.",
-    image: "/images/gallery/gallery-interior-737.jpg",
+    image: "/images/banquet/catering_feast.jpg",
   },
   {
     title: "Nationwide UK Outdoor Catering",
@@ -425,7 +425,7 @@ export default function BanquetingPage() {
             <div className="lg:col-span-6 grid grid-cols-2 gap-4">
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/gallery/gallery-dining-hall-742.jpg"
+                  src="/images/hero/hero-grand-maharaja-at-dusk.png"
                   alt="Royal Banquet Suite Setup at The Grand Maharaja Leicester"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
@@ -445,8 +445,8 @@ export default function BanquetingPage() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/gallery/gallery-interior-737.jpg"
-                  alt="Private Dining Suite at The Grand Maharaja"
+                  src="/images/gallery/gallery-gourmet-feast-spread.png"
+                  alt="Royal Vegetarian Banquet Feast at The Grand Maharaja"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 50vw, 25vw"

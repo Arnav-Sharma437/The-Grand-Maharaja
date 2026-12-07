@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { Phone, ArrowRight } from "lucide-react";
+import { Phone, CalendarCheck } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/constants";
 
 export function MobileStickyBar() {
@@ -11,28 +11,33 @@ export function MobileStickyBar() {
   return (
     <aside
       aria-label="Quick Actions"
-      className="lg:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#0D0C0A]/95 dark:bg-[#0D0C0A]/95 backdrop-blur-md border-t border-[#D4AF37]/30 shadow-[0_-8px_30px_rgba(0,0,0,0.8)] px-3 pt-2 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
+      className="lg:hidden fixed bottom-5 right-4 z-50 flex flex-col items-end gap-2.5 pb-[env(safe-area-inset-bottom)]"
     >
-      <div className="max-w-md mx-auto flex items-center gap-2.5">
-        {/* Call Button */}
-        <a
-          href={phoneHref}
-          className="flex-1 h-11 inline-flex items-center justify-center gap-2 px-3 bg-[#181511] hover:bg-[#221C14] text-[#F5F1EB] border border-[#D4AF37]/40 rounded-xl text-xs font-semibold tracking-wide shadow-xs active:scale-[0.98] transition-all"
-          aria-label={`Call ${SITE_CONFIG.contact.displayPhone}`}
-        >
-          <Phone className="w-3.5 h-3.5 text-[#D4AF37] shrink-0" />
-          <span className="truncate">{SITE_CONFIG.contact.displayPhone}</span>
-        </a>
+      {/* Floating Call Number Icon Pill */}
+      <a
+        href={phoneHref}
+        className="inline-flex items-center gap-2 h-11 px-3.5 bg-[#0D0C0A]/95 hover:bg-[#181511] text-[#F5F1EB] border border-[#D4AF37]/50 rounded-full shadow-[0_8px_24px_rgba(0,0,0,0.65)] backdrop-blur-md active:scale-95 transition-all"
+        aria-label={`Call ${SITE_CONFIG.contact.displayPhone}`}
+      >
+        <span className="w-7 h-7 rounded-full bg-[#D4AF37]/15 border border-[#D4AF37]/40 flex items-center justify-center shrink-0">
+          <Phone className="w-3.5 h-3.5 text-[#D4AF37]" />
+        </span>
+        <span className="text-[11px] font-semibold tracking-wide whitespace-nowrap">
+          {SITE_CONFIG.contact.displayPhone}
+        </span>
+      </a>
 
-        {/* Book a Table Button */}
-        <Link
-          href="/contact#book-table"
-          className="shimmer-hover flex-1 h-11 inline-flex items-center justify-center gap-2 px-3 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] hover:from-[#A38137] hover:to-[#8C6E2E] text-white rounded-xl text-xs font-bold uppercase tracking-wider shadow-[0_4px_16px_rgba(140,110,46,0.4)] active:scale-[0.98] transition-all"
-        >
-          <span>BOOK A TABLE</span>
-          <ArrowRight className="w-3.5 h-3.5 shrink-0" />
-        </Link>
-      </div>
+      {/* Floating Book a Table Icon Pill */}
+      <Link
+        href="/contact#book-table"
+        className="shimmer-hover inline-flex items-center gap-2 h-11 px-4 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] hover:from-[#A38137] hover:to-[#8C6E2E] text-white rounded-full shadow-[0_8px_24px_rgba(140,110,46,0.5)] active:scale-95 transition-all"
+        aria-label="Book a Table"
+      >
+        <CalendarCheck className="w-4 h-4 shrink-0" />
+        <span className="text-[11px] font-bold uppercase tracking-wider whitespace-nowrap">
+          Book a Table
+        </span>
+      </Link>
     </aside>
   );
 }

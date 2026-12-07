@@ -51,128 +51,11 @@ export interface GalleryItem {
 const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
   // ── Instagram Video Reels ──
   {
-    id: "reel-1",
-    type: "reel",
-    title: "Sizzling Royal Tandoori Platter",
-    videoUrl: "/images/gallery/3594037010001002071.mp4",
-    imageUrl: "/images/gallery/3594037010001002071.jpg",
-    category: "culinary",
-    caption:
-      "Artisanal clay-oven marinated paneer skewers and crisp spiced bell peppers sizzling to perfection.",
-    likes: "2.4K",
-    views: "18.5K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-2",
-    type: "reel",
-    title: "Grand Banquet Hall Ambience",
-    videoUrl: "/images/gallery/3594758319022447585.mp4",
-    imageUrl: "/images/gallery/3594758319022447585.jpg",
-    category: "banquets",
-    caption:
-      "Opulent private banquet suite prepared for a royal celebration with gold drapery and warm crystal chandeliers.",
-    likes: "1.9K",
-    views: "14.2K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-3",
-    type: "reel",
-    title: "Handcrafted Royal Dahi Puri Artistry",
-    videoUrl: "/images/gallery/3668759185878039152.mp4",
-    imageUrl: "/images/food/authentic-dahi-puri.png",
-    category: "culinary",
-    caption:
-      "Crispy hollow puris filled with spiced potatoes, topped with sweetened yogurt, tangy chutneys, crunchy sev, and pomegranate jewels.",
-    likes: "3.1K",
-    views: "22.8K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-4",
-    type: "reel",
-    title: "Evening Lights & Golden Backlit Bar",
-    videoUrl: "/images/gallery/3603476693436898983.mp4",
-    imageUrl: "/images/gallery/3603476693436898983.jpg",
-    category: "dining",
-    caption:
-      "The majestic golden amber glow of our signature bar at dusk in Leicester.",
-    likes: "1.8K",
-    views: "11.6K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-5",
-    type: "reel",
-    title: "Chef's Special Vegetarian Feast",
-    videoUrl: "/images/gallery/3605031425192442853.mp4",
-    imageUrl: "/images/gallery/3605031425192442853.jpg",
-    category: "culinary",
-    caption:
-      "Authentic Indian vegetarian feast featuring slow-simmered dal, fresh rotlis, and fragrant curries.",
-    likes: "4.2K",
-    views: "31.0K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-6",
-    type: "reel",
-    title: "Wedding Celebration Setup",
-    videoUrl: "/images/gallery/3615254849588118892.mp4",
-    imageUrl: "/images/gallery/3615254849588118892.jpg",
-    category: "banquets",
-    caption:
-      "A celebration setup hosted in our 80-guest luxury banquet suite in Leicester.",
-    likes: "2.7K",
-    views: "19.3K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-7",
-    type: "reel",
-    title: "Fresh Artisanal Breads from the Hearth",
-    videoUrl: "/images/gallery/3616392538970423008.mp4",
-    imageUrl: "/images/gallery/3616392538970423008.jpg",
-    category: "culinary",
-    caption:
-      "Fluffy buttery tandoori naans baked fresh inside the live clay tandoor oven.",
-    likes: "2.3K",
-    views: "16.7K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-8",
-    type: "reel",
-    title: "Warm Saffron Gulab Jamun & Kulfi",
-    videoUrl: "/images/gallery/3618597523330236227.mp4",
-    imageUrl: "/images/gallery/3618597523330236227.jpg",
-    category: "culinary",
-    caption:
-      "Melt-in-the-mouth slow-simmered milk dumplings paired with handmade pistachio kulfi.",
-    likes: "3.5K",
-    views: "27.4K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
-    id: "reel-9",
-    type: "reel",
-    title: "Imperial Interior & Chandeliers",
-    videoUrl: "/images/gallery/3619333221809302603.mp4",
-    imageUrl: "/images/gallery/3619333221809302603.jpg",
-    category: "dining",
-    caption:
-      "Step into an oasis of regal gold ceilings, crystal chandeliers, and opulent hospitality.",
-    likes: "1.6K",
-    views: "12.0K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
-  {
     id: "reel-10",
     type: "reel",
     title: "Silver-Service Outdoor Catering Spread",
-    videoUrl: "/images/gallery/3621427941054134892.mp4",
-    imageUrl: "/images/gallery/3621427941054134892.jpg",
+    videoUrl: "/images/gallery/3619333221809302603.mp4",
+    imageUrl: "/images/gallery/3619333221809302603.jpg",
     category: "banquets",
     caption:
       "Full silver-service outdoor catering delivered across the UK with dedicated Jain sanctum chefs.",
@@ -193,19 +76,6 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
     views: "15.8K",
     instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
   },
-  {
-    id: "reel-12",
-    type: "reel",
-    title: "The Grand Maharaja Walkthrough",
-    videoUrl: "/images/gallery/gallery-restaurant-video-625.mp4",
-    imageUrl: "/images/gallery/gallery-dining-hall-742.jpg",
-    category: "dining",
-    caption:
-      "A cinematic royal walkthrough of Leicester's premier pure vegetarian culinary sanctuary.",
-    likes: "5.4K",
-    views: "42.0K",
-    instagramUrl: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
-  },
 
   // ── High-Resolution Photographic Masterpieces ──
   {
@@ -220,7 +90,7 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
   {
     id: "photo-2",
     type: "photo",
-    title: "Regal Banquet Hall Grand Layout",
+    title: "Royal Banquet Hall Grand Layout",
     imageUrl: "/images/gallery/gallery-dining-hall-742.jpg",
     category: "banquets",
     caption:
@@ -236,24 +106,6 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
       "The majestic bar and dining room illuminated at dusk, serving signature non-alcoholic creations and imperial spirits.",
   },
   {
-    id: "photo-4",
-    type: "photo",
-    title: "Luxury Dining Room & Chandeliers",
-    imageUrl: "/images/hero/hero-slider-royal-ambiance-1.jpg",
-    category: "dining",
-    caption:
-      "Intimate family dining tables adorned with warm amber lighting and regal gold trim.",
-  },
-  {
-    id: "photo-5",
-    type: "photo",
-    title: "Bespoke Banquet Stage Decor",
-    imageUrl: "/images/gallery/gallery-decor-741.png",
-    category: "banquets",
-    caption:
-      "Traditional floral mandap and ceremonial decor handcrafted for private celebrations.",
-  },
-  {
     id: "photo-6",
     type: "photo",
     title: "Imperial Dining Hall Architecture",
@@ -263,24 +115,6 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
       "Expansive dining floor welcoming families and food lovers from all over Leicester and the UK.",
   },
   {
-    id: "photo-7",
-    type: "photo",
-    title: "Sacred Spices & Condiments",
-    imageUrl: "/images/about/about-royal-indian-spices-condiments.jpg",
-    category: "culinary",
-    caption:
-      "Whole cardamom pods, star anise, saffron, and stone-ground spices selected daily for authentic depth.",
-  },
-  {
-    id: "photo-8",
-    type: "photo",
-    title: "The Grand Maharaja Exterior Façade",
-    imageUrl: "/images/about/about-grand-maharaja-exterior-facade.png",
-    category: "dining",
-    caption:
-      "Our prominent restaurant landmark located at 209 Catherine St, Leicester LE4 6GE with private parking.",
-  },
-  {
     id: "photo-9",
     type: "photo",
     title: "Handcrafted Royal Dahi Puri",
@@ -288,15 +122,6 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
     category: "culinary",
     caption:
       "Crisp hollow puris filled with potatoes, sweetened yogurt, tangy chutneys, crunchy sev, and pomegranate jewels.",
-  },
-  {
-    id: "photo-10",
-    type: "photo",
-    title: "Teal & Gold Royal Suite",
-    imageUrl: "/images/gallery/gallery-interior-737.jpg",
-    category: "banquets",
-    caption:
-      "Imperial teal velvet seating paired with royal golden accents for private celebrations.",
   },
   {
     id: "photo-11",

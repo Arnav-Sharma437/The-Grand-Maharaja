@@ -79,7 +79,7 @@ export function HeroBanner() {
           email: "",
           phone: "",
           eventType: "Table Dining",
-          guests: "2–4",
+          guests: "2",
           date: "",
         });
         setTimeout(() => setSubmitted(false), 5000);

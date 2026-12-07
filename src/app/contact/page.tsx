@@ -161,7 +161,7 @@ export default function ContactPage() {
             <span className="text-[#F5F1EB] font-semibold">Contact &amp; Reservations</span>
           </nav>
 
-          {/* Regal Subtitle Pill */}
+          {/* Royal Subtitle Pill */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1A1610]/80 border border-[#D4AF37]/50 text-[#D4AF37] text-[11px] sm:text-xs font-bold uppercase tracking-[0.25em] mb-4 backdrop-blur-md shadow-[0_0_20px_rgba(212,175,55,0.2)]">
             <Sparkles className="w-3.5 h-3.5 text-[#D4AF37] animate-pulse" />
             <span>ROYAL LEICESTER HOSPITALITY</span>

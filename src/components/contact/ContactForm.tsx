@@ -9,7 +9,7 @@ export function ContactForm() {
     email: "",
     phone: "",
     inquiryType: "Table Dining Reservation",
-    guests: "2–4 Guests",
+    guests: "2",
     preferredDate: "",
     message: "",
   });
@@ -188,23 +188,19 @@ export function ContactForm() {
               htmlFor="guests"
               className="block text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#555555] dark:text-[#A8A194] font-sans mb-1.5"
             >
-              NUMBER OF GUESTS
+              NUMBER OF GUESTS *
             </label>
-            <select
+            <input
               id="guests"
+              type="number"
+              min="1"
+              max="500"
+              required
+              placeholder="2"
               value={formData.guests}
               onChange={(e) => setFormData({ ...formData, guests: e.target.value })}
-              className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] focus:bg-white dark:focus:bg-[#161310] transition-all duration-200 cursor-pointer"
-            >
-              <option value="1–2 Guests">1–2 Guests</option>
-              <option value="2–4 Guests">2–4 Guests</option>
-              <option value="5–10 Guests">5–10 Guests</option>
-              <option value="11–25 Guests">11–25 Guests</option>
-              <option value="26–50 Guests">26–50 Guests</option>
-              <option value="51–80 Guests (Full Banquet Suite)">51–80 Guests (Full Banquet Suite)</option>
-              <option value="80–150 Guests (UK Outdoor Catering)">80–150 Guests (UK Outdoor Catering)</option>
-              <option value="150+ Guests (Grand Outdoor Feast)">150+ Guests (Grand Outdoor Feast)</option>
-            </select>
+              className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] placeholder-[#A8A29E] dark:placeholder-[#666] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] focus:bg-white dark:focus:bg-[#161310] focus:ring-1 focus:ring-[#9B7B34] transition-all duration-200"
+            />
           </div>
         </div>
 

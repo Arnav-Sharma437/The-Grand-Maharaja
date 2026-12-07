@@ -26,7 +26,7 @@ import {
 export const metadata: Metadata = constructMetadata({
   title: "About Our Royal Heritage & Story",
   description:
-    "Learn about The Grand Maharaja in Leicester — an authentic sanctuary of North Indian & Gujarati vegetarian fine gastronomy, dedicated Jain kitchen sanctum, and regal banqueting.",
+    "Learn about The Grand Maharaja in Leicester — an authentic sanctuary of North Indian & Gujarati vegetarian fine gastronomy, dedicated Jain kitchen sanctum, and royal banqueting.",
   pathname: "/about",
 });
 
@@ -51,12 +51,12 @@ const HERITAGE_STATS = [
     statNumber: "80 Approx",
     title: "Banquet Suite",
     description: "Opulent private suite for celebrations & milestone events",
-    highlight: "Regal Elegance",
+    highlight: "Royal Elegance",
   },
   {
     icon: Clock,
     statNumber: "Daily",
-    title: "Regal Hospitality",
+    title: "Royal Hospitality",
     description: "Lunch & dinner 12:00 – 22:00 (Sat till 23:00, Wed Closed)",
     highlight: "Authentic Taste",
   },
@@ -98,7 +98,7 @@ export default function AboutPage() {
     <main className="min-h-screen flex flex-col w-full bg-white dark:bg-[#0D0C0A] transition-colors duration-200">
       {/* ─────────────────────────────────────────────────────────────
           SECTION 1: GRAND ROYAL HERO BANNER (Cinematic Banquet Atmosphere)
-          Background: catering_feast.jpg with Dark Golden Regal Vignette
+          Background: catering_feast.jpg with Dark Golden Royal Vignette
       ───────────────────────────────────────────────────────────── */}
       <section className="relative w-full min-h-[440px] sm:min-h-[500px] lg:min-h-[540px] flex items-center justify-center py-16 sm:py-20 lg:py-24 overflow-hidden border-b-2 border-[#D4AF37]/40 shadow-[0_4px_30px_rgba(212,175,55,0.15)]">
         {/* Authentic Background Photo with Next.js Image Optimization */}
@@ -162,7 +162,7 @@ export default function AboutPage() {
 
           {/* Authentic Hero Lead Paragraph */}
           <p className="font-playfair text-base sm:text-xl lg:text-[22px] text-[#F3E5AB] max-w-4xl mx-auto leading-relaxed italic font-normal">
-            &ldquo;A regal sanctuary of authentic North Indian &amp; Gujarati fine vegetarian gastronomy,
+            &ldquo;A royal sanctuary of authentic North Indian &amp; Gujarati fine vegetarian gastronomy,
             sacred hand-ground spices, and generational Indian warmth in the heart of Leicester.&rdquo;
           </p>
 
@@ -266,7 +266,7 @@ export default function AboutPage() {
                   From our dedicated Jain &amp; Swaminarayan kitchen sanctum prepared strictly with
                   dedicated cookware utilizing fresh raw vegetables &amp; potatoes without onion or garlic, to our private 80-guest banqueting
                   suite and welcoming hearth lounge, we invite you to gather, feast, and celebrate in an
-                  atmosphere of enduring warmth and regal hospitality.
+                  atmosphere of enduring warmth and royal hospitality.
                 </p>
               </div>
 
@@ -375,7 +375,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-3 left-3 text-white">
                   <span className="text-[9.5px] font-bold uppercase tracking-wider text-[#F3E5AB] block">
-                    REGAL AMBIANCE
+                    ROYAL AMBIANCE
                   </span>
                   <h5 className="font-playfair text-xs sm:text-sm font-bold">
                     Teal &amp; Gold Dining Hall
@@ -613,7 +613,7 @@ export default function AboutPage() {
                 <p>
                   Whether you are hosting an unforgettable wedding reception, a milestone
                   anniversary, a birthday gala, or a corporate dining event, our private banqueting
-                  hall offers an opulent setting bathed in regal elegance.
+                  hall offers an opulent setting bathed in royal elegance.
                 </p>
                 <p>
                   Accommodating approximately 80 seated guests with bespoke table layouts, attentive silver service,

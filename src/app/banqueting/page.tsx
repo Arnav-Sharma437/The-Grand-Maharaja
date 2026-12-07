@@ -169,7 +169,7 @@ const CELEBRATIONS = [
   {
     title: "Baby Showers & Srimant Ceremonies",
     description: "Traditional rituals accompanied by sacred pure vegetarian and Jain auspicious feasts.",
-    image: "/images/gallery/gallery-decor-741.png",
+    image: "/images/gallery/gallery-interior-737.jpg",
   },
   {
     title: "Nationwide UK Outdoor Catering",
@@ -255,7 +255,7 @@ export default function BanquetingPage() {
             <span className="text-[#F5F1EB] font-semibold">Banqueting &amp; Catering</span>
           </nav>
 
-          {/* Regal Subtitle Pill */}
+          {/* Royal Subtitle Pill */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#1A1610]/80 border border-[#D4AF37]/50 text-[#D4AF37] text-[11px] sm:text-xs font-bold uppercase tracking-[0.25em] mb-4 backdrop-blur-md shadow-[0_0_20px_rgba(212,175,55,0.2)]">
             <Sparkles className="w-3.5 h-3.5 text-[#D4AF37] animate-pulse" />
             <span>IMPERIAL CELEBRATIONS &amp; CATERING</span>
@@ -263,7 +263,7 @@ export default function BanquetingPage() {
 
           {/* Main Hero Heading */}
           <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#F5F1EB] tracking-tight leading-[1.15] max-w-4xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
-            Regal Banqueting Suite &amp;{" "}
+            Royal Banqueting Suite &amp;{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#D4AF37] via-[#F3E5AB] to-[#D4AF37] italic font-normal">
               Outdoor Catering UK
             </span>
@@ -455,8 +455,8 @@ export default function BanquetingPage() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/gallery/gallery-decor-741.png"
-                  alt="Ceremonial Mandap & Celebration Decor at The Grand Maharaja"
+                  src="/images/hero/hero-slider-dining-experience-3.jpg"
+                  alt="Luxury Dining & Bar Ambiance at The Grand Maharaja"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 50vw, 25vw"

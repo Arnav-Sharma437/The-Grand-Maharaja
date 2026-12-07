@@ -455,8 +455,8 @@ export function MenuExplorer() {
             </div>
           </div>
         ) : (
-          /* 3-Column Luxury Cards Grid */
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6 items-start">
+          /* 3-Column Masonry Layout (Eliminates Vertical Blank Gaps) */
+          <div className="columns-1 md:columns-2 lg:columns-3 gap-5 lg:gap-6 space-y-5 lg:space-y-6">
             {filteredCategories.map((category) => {
               const isOpen = openCategories[category.id] ?? true;
 
@@ -464,7 +464,7 @@ export function MenuExplorer() {
                 <div
                   key={category.id}
                   id={category.id}
-                  className="card-hover-elevate bg-white dark:bg-[#161310] rounded-2xl border border-[#E8E1D0] dark:border-[#28221A] border-t-[3px] border-t-[#9B7B34] dark:border-t-[#D4AF37] shadow-[0_4px_20px_rgba(0,0,0,0.03)] dark:shadow-[0_4px_24px_rgba(0,0,0,0.45)] overflow-hidden transition-all duration-300 scroll-mt-24"
+                  className="break-inside-avoid card-hover-elevate bg-white dark:bg-[#161310] rounded-2xl border border-[#E8E1D0] dark:border-[#28221A] border-t-[3px] border-t-[#9B7B34] dark:border-t-[#D4AF37] shadow-[0_4px_20px_rgba(0,0,0,0.03)] dark:shadow-[0_4px_24px_rgba(0,0,0,0.45)] overflow-hidden transition-all duration-300 scroll-mt-24"
                 >
                   {/* Category Header (Clickable Dropdown Toggle) */}
                   <button

@@ -88,15 +88,6 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
       "An elaborate imperial vegetarian feast featuring regional curries, fragrant biryani, and house-made chutneys.",
   },
   {
-    id: "photo-2",
-    type: "photo",
-    title: "Royal Banquet Hall Grand Layout",
-    imageUrl: "/images/gallery/gallery-dining-hall-742.jpg",
-    category: "banquets",
-    caption:
-      "Spacious luxury banquet dining room configured for celebratory receptions and anniversary parties.",
-  },
-  {
     id: "photo-3",
     type: "photo",
     title: "Dining Ambiance & Bar Lounge",
@@ -181,14 +172,18 @@ export function GalleryExplorer() {
     }
   }, []);
 
-  // Filter items based on activeCategory
+  // Filter items based on activeCategory, separated into Reels and Photos
   const filteredItems = items.filter((item) => {
     if (activeCategory === "all") return true;
     if (activeCategory === "reels") return item.type === "reel";
     return item.category === activeCategory;
   });
 
-  // Photo Navigation
+  const filteredReels = filteredItems.filter((item) => item.type === "reel");
+  const filteredPhotos = filteredItems.filter((item) => item.type === "photo");
+
+  // Photo & Reel Lists for Navigation
+  const reelsOnly = items.filter((item) => item.type === "reel");
   const photosOnly = items.filter((item) => item.type === "photo");
   const currentPhotoIndex = activePhoto
     ? photosOnly.findIndex((p) => p.id === activePhoto.id)
@@ -223,6 +218,128 @@ export function GalleryExplorer() {
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
+
+  const renderGalleryCard = (item: GalleryItem) => {
+    const isReel = item.type === "reel";
+
+    return (
+      <div
+        key={item.id}
+        className="group relative bg-[#FAF8F5] dark:bg-[#16130F] rounded-2xl overflow-hidden border border-[#E8E2D5] dark:border-[#282218] shadow-[0_4px_20px_rgba(0,0,0,0.03)] dark:shadow-[0_4px_20px_rgba(0,0,0,0.3)] transition-all duration-300 hover:shadow-xl hover:-translate-y-1 flex flex-col"
+      >
+        {/* Media Container: 9:14 for Reels, 4:3 for Photos */}
+        <div
+          className={`relative w-full overflow-hidden bg-black ${
+            isReel ? "aspect-[9/14]" : "aspect-[4/3]"
+          }`}
+        >
+          {/* Thumbnail / Poster Image */}
+          <Image
+            src={item.imageUrl}
+            alt={item.title}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            className="object-cover group-hover:scale-105 transition-transform duration-500"
+          />
+
+          {/* Dark Vignette Overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
+
+          {/* Top Badges */}
+          <div className="absolute top-3 left-3 right-3 flex items-center justify-between z-10">
+            {isReel ? (
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md text-[#FFF] text-[10px] font-bold uppercase tracking-wider border border-white/20">
+                <InstagramIcon className="w-3 h-3 text-[#E1306C]" />
+                <span>REEL</span>
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md text-[#FFF] text-[10px] font-bold uppercase tracking-wider border border-white/20">
+                <Camera className="w-3 h-3 text-[#D4AF37]" />
+                <span>PHOTO</span>
+              </span>
+            )}
+
+            {isReel && (
+              <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-white/90 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded-full">
+                <Eye className="w-3 h-3 text-[#D4AF37]" />
+                <span>{item.views}</span>
+              </span>
+            )}
+          </div>
+
+          {/* Center Play Button for Reels / Zoom Icon for Photos */}
+          <div className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
+            {isReel ? (
+              <button
+                onClick={() => {
+                  setActiveReel(item);
+                  setIsReelPlaying(true);
+                }}
+                className="pointer-events-auto w-14 h-14 rounded-full bg-black/60 group-hover:bg-[#8C6E2E] dark:group-hover:bg-[#D4AF37] group-hover:scale-110 text-white dark:group-hover:text-[#12100D] border-2 border-white/80 group-hover:border-transparent flex items-center justify-center transition-all duration-300 shadow-2xl"
+                aria-label={`Play ${item.title}`}
+              >
+                <Play className="w-6 h-6 ml-1 fill-current" />
+              </button>
+            ) : (
+              <button
+                onClick={() => setActivePhoto(item)}
+                className="pointer-events-auto opacity-0 group-hover:opacity-100 w-12 h-12 rounded-full bg-black/70 hover:bg-[#8C6E2E] dark:hover:bg-[#D4AF37] text-white dark:hover:text-[#12100D] border border-white/40 flex items-center justify-center transition-all duration-300 shadow-xl"
+                aria-label={`Zoom ${item.title}`}
+              >
+                <Maximize2 className="w-5 h-5" />
+              </button>
+            )}
+          </div>
+
+          {/* Bottom Info Overlay */}
+          <div className="absolute bottom-3 left-3 right-3 z-10 text-white">
+            <p className="font-playfair text-sm sm:text-base font-bold line-clamp-1 drop-shadow-md">
+              {item.title}
+            </p>
+            <p className="font-sans text-[11px] text-[#DDD] line-clamp-2 mt-1 leading-snug drop-shadow-sm">
+              {item.caption}
+            </p>
+
+            {/* Reels Footer Metrics & Direct Instagram Link */}
+            {isReel && (
+              <div className="flex items-center justify-between mt-3 pt-2 border-t border-white/20 text-[11px]">
+                <span className="flex items-center gap-1 text-[#E1306C] font-semibold">
+                  <Heart className="w-3.5 h-3.5 fill-current" />
+                  <span>{item.likes}</span>
+                </span>
+
+                <a
+                  href={item.instagramUrl || SITE_CONFIG.social.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-white/90 hover:text-[#D4AF37] font-semibold transition-colors"
+                >
+                  <span>Instagram</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Card Sub-actions for Photos */}
+        {!isReel && (
+          <div className="p-3 bg-white dark:bg-[#16130F] flex items-center justify-between border-t border-[#E8E2D5] dark:border-[#282218]">
+            <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#8C6E2E] dark:text-[#D4AF37]">
+              {item.category}
+            </span>
+            <button
+              onClick={() => setActivePhoto(item)}
+              className="text-xs text-[#555] dark:text-[#AAA] hover:text-[#8C6E2E] dark:hover:text-[#D4AF37] font-semibold flex items-center gap-1"
+            >
+              <span>Expand View</span>
+              <Maximize2 className="w-3 h-3" />
+            </button>
+          </div>
+        )}
+      </div>
+    );
+  };
 
   return (
     <div className="w-full flex flex-col items-center">
@@ -270,7 +387,7 @@ export function GalleryExplorer() {
           <div className="flex flex-wrap items-center justify-center gap-3">
             <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white dark:bg-[#1E1B16] border border-[#DDD4BF] dark:border-[#382F22] text-[#8C6E2E] dark:text-[#D4AF37] text-xs font-bold font-sans">
               <Film className="w-4 h-4 text-[#E1306C]" />
-              <span>12 Exclusive Reels</span>
+              <span>{reelsOnly.length} Exclusive {reelsOnly.length === 1 ? "Reel" : "Reels"}</span>
               <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse ml-0.5" />
             </div>
 
@@ -321,135 +438,59 @@ export function GalleryExplorer() {
       </div>
 
       {/* ─────────────────────────────────────────────────────────────
-          3. GALLERY MASONRY & REELS GRID (Strict 1400px)
+          3. SEPARATED REELS & PHOTOGRAPHY GRIDS (Strict 1400px)
       ───────────────────────────────────────────────────────────── */}
       <div
-        className="w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 pb-20"
+        className="w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 pb-20 space-y-14"
         style={{ maxWidth: "1400px" }}
       >
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7">
-          {filteredItems.map((item) => {
-            const isReel = item.type === "reel";
-
-            return (
-              <div
-                key={item.id}
-                className="group relative bg-[#FAF8F5] dark:bg-[#16130F] rounded-2xl overflow-hidden border border-[#E8E2D5] dark:border-[#282218] shadow-[0_4px_20px_rgba(0,0,0,0.03)] dark:shadow-[0_4px_20px_rgba(0,0,0,0.3)] transition-all duration-300 hover:shadow-xl hover:-translate-y-1 flex flex-col"
-              >
-                {/* Media Container: 9:16 for Reels, 4:3 for Photos */}
-                <div
-                  className={`relative w-full overflow-hidden bg-black ${
-                    isReel ? "aspect-[9/14]" : "aspect-[4/3]"
-                  }`}
+        {/* Section A: Instagram Reels */}
+        {filteredReels.length > 0 && (
+          <section aria-labelledby="gallery-reels-heading">
+            <div className="flex items-center justify-between border-b border-[#E8E2D5] dark:border-[#282218] pb-3.5 mb-6">
+              <div className="flex items-center gap-2.5">
+                <Film className="w-5 h-5 text-[#E1306C]" />
+                <h2
+                  id="gallery-reels-heading"
+                  className="font-playfair text-2xl sm:text-3xl font-bold text-[#1A1A1A] dark:text-[#F5F1EB]"
                 >
-                  {/* Thumbnail / Poster Image */}
-                  <Image
-                    src={item.imageUrl}
-                    alt={item.title}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                    className="object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-
-                  {/* Dark Vignette Overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
-
-                  {/* Top Badges */}
-                  <div className="absolute top-3 left-3 right-3 flex items-center justify-between z-10">
-                    {isReel ? (
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md text-[#FFF] text-[10px] font-bold uppercase tracking-wider border border-white/20">
-                        <InstagramIcon className="w-3 h-3 text-[#E1306C]" />
-                        <span>REEL</span>
-                      </span>
-                    ) : (
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md text-[#FFF] text-[10px] font-bold uppercase tracking-wider border border-white/20">
-                        <Camera className="w-3 h-3 text-[#D4AF37]" />
-                        <span>PHOTO</span>
-                      </span>
-                    )}
-
-                    {isReel && (
-                      <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-white/90 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded-full">
-                        <Eye className="w-3 h-3 text-[#D4AF37]" />
-                        <span>{item.views}</span>
-                      </span>
-                    )}
-                  </div>
-
-                  {/* Center Play Button for Reels / Zoom Icon for Photos */}
-                  <div className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
-                    {isReel ? (
-                      <button
-                        onClick={() => {
-                          setActiveReel(item);
-                          setIsReelPlaying(true);
-                        }}
-                        className="pointer-events-auto w-14 h-14 rounded-full bg-black/60 group-hover:bg-[#8C6E2E] dark:group-hover:bg-[#D4AF37] group-hover:scale-110 text-white dark:group-hover:text-[#12100D] border-2 border-white/80 group-hover:border-transparent flex items-center justify-center transition-all duration-300 shadow-2xl"
-                        aria-label={`Play ${item.title}`}
-                      >
-                        <Play className="w-6 h-6 ml-1 fill-current" />
-                      </button>
-                    ) : (
-                      <button
-                        onClick={() => setActivePhoto(item)}
-                        className="pointer-events-auto opacity-0 group-hover:opacity-100 w-12 h-12 rounded-full bg-black/70 hover:bg-[#8C6E2E] dark:hover:bg-[#D4AF37] text-white dark:hover:text-[#12100D] border border-white/40 flex items-center justify-center transition-all duration-300 shadow-xl"
-                        aria-label={`Zoom ${item.title}`}
-                      >
-                        <Maximize2 className="w-5 h-5" />
-                      </button>
-                    )}
-                  </div>
-
-                  {/* Bottom Info Overlay */}
-                  <div className="absolute bottom-3 left-3 right-3 z-10 text-white">
-                    <p className="font-playfair text-sm sm:text-base font-bold line-clamp-1 drop-shadow-md">
-                      {item.title}
-                    </p>
-                    <p className="font-sans text-[11px] text-[#DDD] line-clamp-2 mt-1 leading-snug drop-shadow-sm">
-                      {item.caption}
-                    </p>
-
-                    {/* Reels Footer Metrics & Direct Instagram Link */}
-                    {isReel && (
-                      <div className="flex items-center justify-between mt-3 pt-2 border-t border-white/20 text-[11px]">
-                        <span className="flex items-center gap-1 text-[#E1306C] font-semibold">
-                          <Heart className="w-3.5 h-3.5 fill-current" />
-                          <span>{item.likes}</span>
-                        </span>
-
-                        <a
-                          href={item.instagramUrl || SITE_CONFIG.social.instagram}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-white/90 hover:text-[#D4AF37] font-semibold transition-colors"
-                        >
-                          <span>Instagram</span>
-                          <ExternalLink className="w-3 h-3" />
-                        </a>
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                {/* Card Sub-actions for Photos */}
-                {!isReel && (
-                  <div className="p-3 bg-white dark:bg-[#16130F] flex items-center justify-between border-t border-[#E8E2D5] dark:border-[#282218]">
-                    <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#8C6E2E] dark:text-[#D4AF37]">
-                      {item.category}
-                    </span>
-                    <button
-                      onClick={() => setActivePhoto(item)}
-                      className="text-xs text-[#555] dark:text-[#AAA] hover:text-[#8C6E2E] dark:hover:text-[#D4AF37] font-semibold flex items-center gap-1"
-                    >
-                      <span>Expand View</span>
-                      <Maximize2 className="w-3 h-3" />
-                    </button>
-                  </div>
-                )}
+                  Instagram Reels
+                </h2>
               </div>
-            );
-          })}
-        </div>
+              <span className="text-xs font-bold uppercase tracking-wider text-[#8C6E2E] dark:text-[#D4AF37]">
+                {filteredReels.length} {filteredReels.length === 1 ? "Reel" : "Reels"}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7">
+              {filteredReels.map((item) => renderGalleryCard(item))}
+            </div>
+          </section>
+        )}
+
+        {/* Section B: Photography Showcase */}
+        {filteredPhotos.length > 0 && (
+          <section aria-labelledby="gallery-photos-heading">
+            <div className="flex items-center justify-between border-b border-[#E8E2D5] dark:border-[#282218] pb-3.5 mb-6">
+              <div className="flex items-center gap-2.5">
+                <Camera className="w-5 h-5 text-[#8C6E2E] dark:text-[#D4AF37]" />
+                <h2
+                  id="gallery-photos-heading"
+                  className="font-playfair text-2xl sm:text-3xl font-bold text-[#1A1A1A] dark:text-[#F5F1EB]"
+                >
+                  Photography Showcase
+                </h2>
+              </div>
+              <span className="text-xs font-bold uppercase tracking-wider text-[#8C6E2E] dark:text-[#D4AF37]">
+                {filteredPhotos.length} {filteredPhotos.length === 1 ? "Photo" : "Photos"}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7">
+              {filteredPhotos.map((item) => renderGalleryCard(item))}
+            </div>
+          </section>
+        )}
       </div>
 
       {/* ─────────────────────────────────────────────────────────────

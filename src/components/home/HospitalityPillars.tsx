@@ -25,7 +25,7 @@ const PILLARS_DATA = [
     badgeType: "green",
     image: "/images/food/authentic-dahi-puri.png",
     alt: "Handcrafted Dahi Puri - Jain and Swaminarayan Kitchen Sanctum",
-    title: "Jain & Swaminarayan",
+    title: "Dahi Puri (Jain & Swaminarayan)",
     hasGreenDot: true,
     description:
       "Specially prepared in dedicated cookware without onion or garlic, utilizing fresh raw garden vegetables and potatoes cooked to order with zero compromise on taste.",

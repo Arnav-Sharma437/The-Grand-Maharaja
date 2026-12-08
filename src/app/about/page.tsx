@@ -498,7 +498,7 @@ export default function AboutPage() {
               </div>
 
               <h2 className="font-playfair text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#1A1A1A] dark:text-[#F5F1EB] tracking-tight leading-tight">
-                Dedicated Jain &amp; Swaminarayan Sanctum
+                Jain &amp; Swaminarayan Dahi Puri &amp; Sanctum
               </h2>
 
               <div className="space-y-4 mt-6 font-sans text-xs sm:text-sm text-[#555555] dark:text-[#A8A194] leading-relaxed">

@@ -545,8 +545,8 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="group relative rounded-3xl overflow-hidden border border-[#E6E0D4] dark:border-[#2C261D] shadow-[0_12px_40px_rgba(0,0,0,0.08)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.5)] h-[360px] sm:h-[440px]">
                 <Image
-                  src="/images/about/about-jain-culinary-sanctum.jpg"
-                  alt="Specialized Jain and Swaminarayan Kitchen Sanctum at The Grand Maharaja"
+                  src="/images/food/authentic-dahi-puri.png"
+                  alt="Handcrafted Dahi Puri from our Specialized Jain and Swaminarayan Kitchen Sanctum"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 1024px) 100vw, 650px"

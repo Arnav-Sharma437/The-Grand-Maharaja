@@ -23,8 +23,8 @@ const PILLARS_DATA = [
   {
     badge: "100% DEDICATED SANCTUM",
     badgeType: "green",
-    image: "/images/about/about-jain-culinary-sanctum.jpg",
-    alt: "No Onion & No Garlic - Jain and Swaminarayan Kitchen Sanctum",
+    image: "/images/food/authentic-dahi-puri.png",
+    alt: "Handcrafted Dahi Puri - Jain and Swaminarayan Kitchen Sanctum",
     title: "Jain & Swaminarayan",
     hasGreenDot: true,
     description:

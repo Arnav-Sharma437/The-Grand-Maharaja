@@ -554,10 +554,10 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-5 left-5 right-5 p-4 rounded-xl bg-white/90 dark:bg-[#181511]/90 backdrop-blur-md border border-[#EAE3D6] dark:border-[#2E281F]">
                   <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#059669] dark:text-[#34D399] block">
-                    SANCTITY GUARANTEED
+                    HANDCRAFTED DAHI PURI &bull; JAIN SANCTUM
                   </span>
                   <p className="text-xs sm:text-[13px] font-semibold text-[#1A1A1A] dark:text-[#F5F1EB] mt-0.5">
-                    100% Dedicated utensils, separate tawas &amp; sacred Sattvic ingredients
+                    Freshly prepared with zero onion &amp; garlic in 100% dedicated cookware
                   </p>
                 </div>
               </div>

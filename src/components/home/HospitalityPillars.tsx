@@ -21,7 +21,7 @@ const PILLARS_DATA = [
     linkColor: "gold",
   },
   {
-    badge: "100% DEDICATED SANCTUM",
+    badge: "DAHI PURI • JAIN SANCTUM",
     badgeType: "green",
     image: "/images/food/authentic-dahi-puri.png",
     alt: "Handcrafted Dahi Puri - Jain and Swaminarayan Kitchen Sanctum",

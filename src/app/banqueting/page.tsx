@@ -404,8 +404,8 @@ export default function BanquetingPage() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/banquet/real-banquet-hall-2.jpg"
-                  alt="Celebration Banquet Seating & Buffet Setup at The Grand Maharaja"
+                  src="/images/banquet/banquet-buffet-shahi-paneer.jpg"
+                  alt="Authentic Shahi Paneer Buffet Chafing Dish at The Grand Maharaja"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 50vw, 25vw"
@@ -414,8 +414,8 @@ export default function BanquetingPage() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/banquet/real-banquet-hall-3.jpg"
-                  alt="Private Banquet Hall & Party Decor at The Grand Maharaja"
+                  src="/images/banquet/banquet-buffet-fresh-salad.jpg"
+                  alt="Fresh Garden Salad & Mint Chutney Platter at The Grand Maharaja"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 50vw, 25vw"
@@ -424,8 +424,8 @@ export default function BanquetingPage() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/hero/hero-slider-royal-ambiance-1.jpg"
-                  alt="Luxury Dining & Banquet Ambiance at The Grand Maharaja"
+                  src="/images/banquet/banquet-buffet-manchurian-dry.jpg"
+                  alt="Crispy Manchurian Dry Buffet Dish at The Grand Maharaja"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 50vw, 25vw"

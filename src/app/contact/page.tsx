@@ -449,7 +449,7 @@ export default function ContactPage() {
           <div className="relative rounded-3xl overflow-hidden border-2 border-[#D4AF37]/40 shadow-xl bg-white dark:bg-[#181511]">
             <iframe
               title="The Grand Maharaja Leicester Google Maps Location"
-              src="https://maps.google.com/maps?q=The+Grand+Maharaja,+209+Catherine+St,+Leicester+LE4+6GE&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              src="https://maps.google.com/maps?q=The+Grand+Maharaja,+209+Catherine+St,+Leicester+LE4+6GE&t=k&z=19&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="450"
               style={{ border: 0 }}

@@ -140,7 +140,7 @@ export function BanquetingInquiry() {
               <div className="relative w-full h-[160px] sm:h-[180px] rounded-2xl overflow-hidden border border-[#E8E2D5] dark:border-[#2C261D] bg-[#EFEBE4] dark:bg-[#1E1B16] group/map">
                 <iframe
                   title="The Grand Maharaja Location Map"
-                  src="https://maps.google.com/maps?q=The+Grand+Maharaja,+209+Catherine+St,+Leicester+LE4+6GE&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=The+Grand+Maharaja,+209+Catherine+St,+Leicester+LE4+6GE&t=k&z=19&ie=UTF8&iwloc=&output=embed"
                   className="w-full h-full border-0 filter saturate-90 contrast-[0.95]"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

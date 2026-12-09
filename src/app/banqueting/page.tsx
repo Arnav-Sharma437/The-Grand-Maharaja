@@ -123,32 +123,32 @@ const CELEBRATIONS = [
   {
     title: "Indian Weddings & Receptions",
     description: "Opulent settings with bespoke stage decor, mandap staging, and silver-service catering.",
-    image: "/images/hero/hero-grand-maharaja-at-dusk.png",
+    image: "/images/banquet/real-banquet-hall-1.jpg",
   },
   {
     title: "Sanji, Mehndi & Sangeet Nights",
     description: "Vibrant celebratory evenings with spacious dance floor, live chaat counters, and mocktail bar.",
-    image: "/images/hero/hero-slider-royal-ambiance-1.jpg",
+    image: "/images/banquet/real-banquet-hall-2.jpg",
   },
   {
     title: "Milestone Birthdays & Anniversaries",
     description: "Intimate family banqueting or private celebratory galas tailored with personalized menus.",
-    image: "/images/hero/hero-slider-dining-experience-3.jpg",
+    image: "/images/banquet/real-banquet-hall-3.jpg",
   },
   {
     title: "Baby Showers & Srimant Ceremonies",
     description: "Traditional rituals accompanied by sacred pure vegetarian and Jain auspicious feasts.",
-    image: "/images/banquet/catering_feast.jpg",
+    image: "/images/banquet/real-banquet-hall-1.jpg",
   },
   {
     title: "Nationwide UK Outdoor Catering",
     description: "Live clay tandoors, dedicated sanctum kitchens, and chaat stations delivered to your venue across the UK.",
-    image: "/images/gallery/gallery-gourmet-feast-spread.png",
+    image: "/images/banquet/catering_feast.jpg",
   },
   {
     title: "Corporate Galas & Award Dinners",
     description: "Executive presentation AV, professional staging, and silver-service dining for corporate clients.",
-    image: "/images/food/tgm_about_cozy_lounge.jpg",
+    image: "/images/banquet/real-banquet-hall-2.jpg",
   },
 ];
 
@@ -184,7 +184,7 @@ export default function BanquetingPage() {
       <section className="relative w-full min-h-[460px] sm:min-h-[520px] lg:min-h-[560px] flex items-center justify-center py-16 sm:py-20 lg:py-24 overflow-hidden border-b-2 border-[#D4AF37]/40 shadow-[0_4px_30px_rgba(212,175,55,0.15)]">
         {/* Authentic Background Photo */}
         <Image
-          src="/images/hero/hero-slider-royal-ambiance-1.jpg"
+          src="/images/banquet/real-banquet-hall-1.jpg"
           alt="The Grand Maharaja Royal Banqueting Suite Leicester"
           fill
           priority
@@ -394,7 +394,7 @@ export default function BanquetingPage() {
             <div className="lg:col-span-6 grid grid-cols-2 gap-4">
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
-                  src="/images/hero/hero-grand-maharaja-at-dusk.png"
+                  src="/images/banquet/real-banquet-hall-1.jpg"
                   alt="Royal Banquet Suite Setup at The Grand Maharaja Leicester"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
@@ -404,28 +404,28 @@ export default function BanquetingPage() {
 
               <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
                 <Image
+                  src="/images/banquet/real-banquet-hall-2.jpg"
+                  alt="Celebration Banquet Seating & Buffet Setup at The Grand Maharaja"
+                  fill
+                  className="object-cover hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 1024px) 50vw, 25vw"
+                />
+              </div>
+
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
+                <Image
+                  src="/images/banquet/real-banquet-hall-3.jpg"
+                  alt="Private Banquet Hall & Party Decor at The Grand Maharaja"
+                  fill
+                  className="object-cover hover:scale-105 transition-transform duration-500"
+                  sizes="(max-width: 1024px) 50vw, 25vw"
+                />
+              </div>
+
+              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
+                <Image
                   src="/images/hero/hero-slider-royal-ambiance-1.jpg"
-                  alt="Luxury Banquet Seating & Ambience at The Grand Maharaja"
-                  fill
-                  className="object-cover hover:scale-105 transition-transform duration-500"
-                  sizes="(max-width: 1024px) 50vw, 25vw"
-                />
-              </div>
-
-              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
-                <Image
-                  src="/images/gallery/gallery-gourmet-feast-spread.png"
-                  alt="Royal Vegetarian Banquet Feast at The Grand Maharaja"
-                  fill
-                  className="object-cover hover:scale-105 transition-transform duration-500"
-                  sizes="(max-width: 1024px) 50vw, 25vw"
-                />
-              </div>
-
-              <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-[#D4AF37]/30 shadow-lg">
-                <Image
-                  src="/images/hero/hero-slider-dining-experience-3.jpg"
-                  alt="Luxury Dining & Bar Ambiance at The Grand Maharaja"
+                  alt="Luxury Dining & Banquet Ambiance at The Grand Maharaja"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 1024px) 50vw, 25vw"

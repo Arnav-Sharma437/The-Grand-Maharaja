@@ -132,6 +132,33 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
     caption:
       "Fragrant long-grain basmati layered with garden vegetables, saffron aromatics, and garnished with fried onions, served with cooling raita.",
   },
+  {
+    id: "photo-13",
+    type: "photo",
+    title: "The Grand Maharaja Banquet Hall",
+    imageUrl: "/images/banquet/real-banquet-hall-1.jpg",
+    category: "banquets",
+    caption:
+      "Private banquet hall dressed with round banquet tables, floral celebration arch, and DJ lighting in Leicester.",
+  },
+  {
+    id: "photo-14",
+    type: "photo",
+    title: "Celebration Banquet Seating & Buffet",
+    imageUrl: "/images/banquet/real-banquet-hall-2.jpg",
+    category: "banquets",
+    caption:
+      "White & gold banquet seating arranged for milestone birthdays, anniversaries, and silver-service buffet dining.",
+  },
+  {
+    id: "photo-15",
+    type: "photo",
+    title: "Private Banquet Hall & Party Decor",
+    imageUrl: "/images/banquet/real-banquet-hall-3.jpg",
+    category: "banquets",
+    caption:
+      "Black & gold themed private banquet setup with live chafing dishes and celebratory balloon decor.",
+  },
 ];
 
 const CATEGORIES = [

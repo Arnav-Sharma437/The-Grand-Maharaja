@@ -24,9 +24,9 @@ const REAL_HERO_IMAGES = [
     label: "Royal Gourmet Feast Spread",
   },
   {
-    src: "/images/food/tgm_about_cozy_lounge.jpg",
-    alt: "The Grand Maharaja Cozy Dining Lounge & Interior Ambiance",
-    label: "Dining Ambiance",
+    src: "/images/banquet/real-banquet-hall-1.jpg",
+    alt: "The Grand Maharaja Private Banquet Hall & Celebration Suite in Leicester",
+    label: "Banquet Hall",
   },
 ];
 

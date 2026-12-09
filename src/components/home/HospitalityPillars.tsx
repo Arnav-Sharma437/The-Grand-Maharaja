@@ -36,7 +36,7 @@ const PILLARS_DATA = [
   {
     badge: "PRIVATE BANQUET SUITE",
     badgeType: "white",
-    image: "/images/hero/hero-grand-maharaja-at-dusk.png",
+    image: "/images/banquet/real-banquet-hall-1.jpg",
     alt: "Royal Banqueting Hall Celebrations at The Grand Maharaja",
     title: "Royal Banqueting",
     hasGreenDot: false,

@@ -9,14 +9,14 @@ import { RoyalBackgroundGlow } from "@/components/ui/RoyalBackgroundGlow";
 // Real Authentic Images from the Restaurant for Hero Background
 const REAL_HERO_IMAGES = [
   {
-    src: "/images/hero/hero-slider-royal-ambiance-1.jpg",
-    alt: "The Grand Maharaja Royal Dining Hall & Chandeliers",
-    label: "Imperial Dining Hall",
+    src: "/images/hero/hero-catherine-st-facade.webp",
+    alt: "The Grand Maharaja Vegetarian Restaurant Bar & Banquet Exterior on Catherine Street Leicester",
+    label: "Catherine St Facade",
   },
   {
-    src: "/images/about/about-grand-maharaja-exterior-facade.png",
-    alt: "The Grand Maharaja Fine Indian Cuisine Restaurant Exterior in Leicester",
-    label: "Catherine St Facade",
+    src: "/images/hero/hero-slider-royal-ambiance-1.jpg",
+    alt: "The Grand Maharaja Imperial Dining Hall & Chandeliers",
+    label: "Imperial Dining Hall",
   },
   {
     src: "/images/gallery/gallery-gourmet-feast-spread.png",
@@ -24,8 +24,8 @@ const REAL_HERO_IMAGES = [
     label: "Royal Gourmet Feast Spread",
   },
   {
-    src: "/images/hero/hero-slider-dining-experience-3.jpg",
-    alt: "The Grand Maharaja Royal Dining Ambiance & Bar Experience",
+    src: "/images/food/tgm_about_cozy_lounge.jpg",
+    alt: "The Grand Maharaja Cozy Dining Lounge & Interior Ambiance",
     label: "Dining Ambiance",
   },
 ];

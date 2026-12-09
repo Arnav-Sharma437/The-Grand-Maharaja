@@ -12,7 +12,7 @@ export function BanquetingForm() {
     eventType: "Wedding Reception",
     guestCount: "50",
     serviceNeeded: "Leicester Banqueting Suite + Royal Catering",
-    dietarySanctum: "Standard Pure Vegetarian + Jain Options",
+    banquetPackage: "Gold Imperial Banquet",
     specialRequests: "",
   });
 
@@ -36,7 +36,7 @@ export function BanquetingForm() {
           eventType: formData.eventType,
           guestCount: formData.guestCount,
           serviceNeeded: formData.serviceNeeded,
-          dietarySanctum: formData.dietarySanctum,
+          banquetPackage: formData.banquetPackage,
           specialRequests: formData.specialRequests,
         }),
       });
@@ -51,7 +51,7 @@ export function BanquetingForm() {
           eventType: "Wedding Reception",
           guestCount: "50",
           serviceNeeded: "Leicester Banqueting Suite + Royal Catering",
-          dietarySanctum: "Standard Pure Vegetarian + Jain Options",
+          banquetPackage: "Gold Imperial Banquet",
           specialRequests: "",
         });
         setTimeout(() => setIsSubmitted(false), 8000);
@@ -182,6 +182,7 @@ export function BanquetingForm() {
               <option value="Corporate Gala / Annual Banquet">Corporate Gala / Annual Banquet</option>
               <option value="Religious Satsang / Puja Gathering">Religious Satsang / Puja Gathering</option>
               <option value="Outdoor Event Catering across UK">Outdoor Event Catering across UK</option>
+              <option value="Others">Others</option>
             </select>
           </div>
 
@@ -235,45 +236,36 @@ export function BanquetingForm() {
 
           <div>
             <label
-              htmlFor="banquet-dietary"
+              htmlFor="banquet-package"
               className="block text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#555555] dark:text-[#A8A194] font-sans mb-1.5"
             >
-              DIETARY SANCTUM
+              BANQUET PACKAGE
             </label>
             <select
-              id="banquet-dietary"
-              value={formData.dietarySanctum}
-              onChange={(e) => setFormData({ ...formData, dietarySanctum: e.target.value })}
+              id="banquet-package"
+              value={formData.banquetPackage}
+              onChange={(e) => setFormData({ ...formData, banquetPackage: e.target.value })}
               className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] cursor-pointer"
             >
-              <option value="Standard Pure Vegetarian + Jain Options">
-                Standard Pure Vegetarian + Jain Options
-              </option>
-              <option value="No Onion & Garlic (Fresh Raw Veg & Potatoes - Jain/Swaminarayan)">
-                No Onion &amp; Garlic (Fresh Raw Veg &amp; Potatoes - Jain/Swaminarayan)
-              </option>
-              <option value="100% Swaminarayan Sanctum (No Onion & Garlic)">
-                100% Swaminarayan Sanctum (No Onion &amp; Garlic)
-              </option>
-              <option value="Pure Vegetarian with Vegan Specialities">
-                Pure Vegetarian with Vegan Specialities
-              </option>
+              <option value="Silver Royale Banquet">Silver Royale Banquet</option>
+              <option value="Gold Imperial Banquet">Gold Imperial Banquet</option>
+              <option value="Maharaja Platinum Grand Feast">Maharaja Platinum Grand Feast</option>
+              <option value="Custom Bespoke Package">Custom Bespoke Package</option>
             </select>
           </div>
         </div>
 
-        {/* Row 5: Special Requests & Event Notes */}
+        {/* Row 5: Special Requests & Timings */}
         <div>
           <label
             htmlFor="banquet-notes"
             className="block text-[10.5px] font-bold uppercase tracking-[0.14em] text-[#555555] dark:text-[#A8A194] font-sans mb-1.5"
           >
-            SPECIAL REQUESTS, STAGING &amp; TIMINGS
+            SPECIAL REQUESTS &amp; TIMINGS
           </label>
           <textarea
             id="banquet-notes"
             rows={4}
-            placeholder="Tell us about your event vision — preferred schedule, stage or mandap requirements, live food stations (e.g. live chaat, clay oven tandoor), or special musical setup..."
             value={formData.specialRequests}
             onChange={(e) => setFormData({ ...formData, specialRequests: e.target.value })}
             className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] placeholder-[#A8A29E] dark:placeholder-[#666] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] focus:bg-white dark:focus:bg-[#161310] focus:ring-1 focus:ring-[#9B7B34] transition-all resize-none"

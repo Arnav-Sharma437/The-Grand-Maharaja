@@ -29,7 +29,7 @@ export function MobileStickyBar() {
 
       {/* Floating Book a Table Icon Pill */}
       <Link
-        href="/contact#book-table"
+        href="/#enquiry"
         className="shimmer-hover inline-flex items-center gap-2 h-11 px-4 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] hover:from-[#A38137] hover:to-[#8C6E2E] text-white rounded-full shadow-[0_8px_24px_rgba(140,110,46,0.5)] active:scale-95 transition-all"
         aria-label="Book a Table"
       >

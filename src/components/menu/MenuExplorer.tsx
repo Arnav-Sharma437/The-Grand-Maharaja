@@ -686,7 +686,7 @@ export function MenuExplorer() {
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3.5">
             <Link
-              href="/contact#book-table"
+              href="/#enquiry"
               className="shimmer-hover inline-flex items-center gap-2 px-7 py-3.5 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] hover:from-[#A38137] hover:to-[#8C6E2E] text-white text-xs sm:text-[13px] font-bold uppercase tracking-wider rounded-xl shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200"
             >
               <CalendarCheck className="w-4 h-4" />

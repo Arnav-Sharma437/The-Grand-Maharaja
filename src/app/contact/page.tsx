@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { constructMetadata } from "@/lib/seo";
 import { RoyalBackgroundGlow } from "@/components/ui/RoyalBackgroundGlow";
-import { ContactForm } from "@/components/contact/ContactForm";
 import { SITE_CONFIG } from "@/lib/constants";
 import {
   MapPin,
@@ -20,8 +19,6 @@ import {
   CalendarCheck,
   ChevronRight,
   Home,
-  MessageSquare,
-  HelpCircle,
 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
@@ -94,29 +91,6 @@ const CONTACT_INFO_CARDS = [
     actionLabel: "Explore Food & Drink Menu",
     actionHref: "/menu",
     isExternal: false,
-  },
-];
-
-const FAQS = [
-  {
-    question: "Do I need to book a table in advance?",
-    answer:
-      "While walk-in guests are always cordially welcomed, we strongly recommend advance booking for Friday, Saturday, and Sunday evenings to ensure prime seating for your party.",
-  },
-  {
-    question: "Can you accommodate strict Jain and Swaminarayan diets?",
-    answer:
-      "Yes, absolutely. We prepare dedicated No Onion & No Garlic dishes using fresh, raw vegetables, including fresh potatoes, with dedicated cookware and separate preparation surfaces to honor complete dietary purity.",
-  },
-  {
-    question: "What is the capacity of your private banquet hall?",
-    answer:
-      "Our Grand Maharaja Banquet Suite offers a luxurious private setting with bespoke staging, royal lighting, customizable floral decor, and complete silver-service catering (plus bespoke outdoor catering across the UK).",
-  },
-  {
-    question: "Do you offer pure vegetarian catering outside Leicester?",
-    answer:
-      "Yes! Our master royal culinary team delivers bespoke outdoor catering across the UK for grand wedding ceremonies, receptions, milestone anniversaries, and corporate banquets.",
   },
 ];
 
@@ -198,13 +172,13 @@ export default function ContactPage() {
 
           {/* Quick Action CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mt-7">
-            <a
-              href="#inquiry-form"
+            <Link
+              href="/#enquiry"
               className="shimmer-hover inline-flex items-center gap-2 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] text-white px-6 sm:px-8 py-3.5 rounded-full font-bold text-xs sm:text-[13px] tracking-[0.16em] uppercase shadow-[0_4px_20px_rgba(140,110,46,0.5)] hover:shadow-[0_6px_25px_rgba(212,175,55,0.7)] hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
             >
               <span>Reserve a Table</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
 
             <a
               href="tel:+441165070296"
@@ -298,28 +272,25 @@ export default function ContactPage() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────────
-          SECTION 3: TWO-COLUMN INTERACTIVE INQUIRY & ROYAL PLEDGE
+          SECTION 3: ROYAL HOSPITALITY & DIRECT BOOKING LINKS
       ───────────────────────────────────────────────────────────── */}
-      <section
-        id="inquiry-form"
-        className="relative w-full py-16 sm:py-20 lg:py-24 bg-white dark:bg-[#0D0C0A] transition-colors duration-200 scroll-mt-24"
-      >
+      <section className="relative w-full py-16 sm:py-20 lg:py-24 bg-white dark:bg-[#0D0C0A] transition-colors duration-200">
         <RoyalBackgroundGlow variant="section" particleCount={16} showMandala={false} />
 
         <div
           className="relative z-10 w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10"
           style={{ maxWidth: "1400px" }}
         >
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-            {/* Left Column (5 Cols): Royal Welcome & Social Channels */}
-            <div className="lg:col-span-5 space-y-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* Left Column (6 Cols): Royal Welcome, Quick Booking CTAs & Social Channels */}
+            <div className="lg:col-span-6 space-y-7">
               <div>
                 <div className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#8C6E2E] dark:text-[#D4AF37] font-sans mb-3">
                   <Sparkles className="w-3.5 h-3.5" />
                   <span>EXPERIENCE THE ROYAL TOUCH</span>
                 </div>
 
-                <h2 className="font-playfair text-3xl sm:text-4xl lg:text-[40px] font-bold text-[#1A1A1A] dark:text-[#F5F1EB] tracking-tight leading-[1.2]">
+                <h2 className="font-playfair text-3xl sm:text-4xl lg:text-[42px] font-bold text-[#1A1A1A] dark:text-[#F5F1EB] tracking-tight leading-[1.2]">
                   We Welcome Your Presence With{" "}
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#8C6E2E] via-[#B89647] to-[#8C6E2E] dark:from-[#D4AF37] dark:via-[#F3E5AB] dark:to-[#D4AF37] italic font-normal">
                     Warmth &amp; Honor
@@ -329,52 +300,33 @@ export default function ContactPage() {
                 <p className="font-sans text-xs sm:text-sm text-[#555555] dark:text-[#A0988A] leading-relaxed mt-4">
                   At The Grand Maharaja, every table reservation and event booking is prepared with
                   meticulous care. Whether you are craving an evening of authentic Indian vegetarian cuisine,
-                  celebrating a wedding anniversary, or coordinating an outdoor banquet of hundreds,
+                  celebrating a wedding anniversary, or coordinating an outdoor banquet,
                   our staff will orchestrate an unforgettable experience.
                 </p>
               </div>
 
-              {/* 3 Pillar Assurances */}
-              <div className="space-y-4 pt-2">
-                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18]">
-                  <ShieldCheck className="w-5 h-5 text-[#8C6E2E] dark:text-[#D4AF37] shrink-0 mt-0.5" />
-                  <div>
-                    <h4 className="font-playfair text-sm font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
-                      100% Dedicated Pure Vegetarian
-                    </h4>
-                    <p className="text-xs text-[#666666] dark:text-[#A0988A] font-sans mt-0.5">
-                      Authentic kitchen sanctum with strict No Onion &amp; No Garlic options (fresh raw vegetables &amp; potatoes).
-                    </p>
-                  </div>
-                </div>
+              {/* Direct Reservation & Banquet CTAs */}
+              <div className="flex flex-wrap items-center gap-3 pt-1">
+                <Link
+                  href="/#enquiry"
+                  className="shimmer-hover inline-flex items-center gap-2 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] text-white px-6 py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all"
+                >
+                  <CalendarCheck className="w-4 h-4" />
+                  <span>Book a Table</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
 
-                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18]">
-                  <Users className="w-5 h-5 text-[#8C6E2E] dark:text-[#D4AF37] shrink-0 mt-0.5" />
-                  <div>
-                    <h4 className="font-playfair text-sm font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
-                      Private Luxury Banquet Suite
-                    </h4>
-                    <p className="text-xs text-[#666666] dark:text-[#A0988A] font-sans mt-0.5">
-                      Full audio-visual setup, custom seating layouts, and dedicated silver banquet service.
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18]">
-                  <Car className="w-5 h-5 text-[#8C6E2E] dark:text-[#D4AF37] shrink-0 mt-0.5" />
-                  <div>
-                    <h4 className="font-playfair text-sm font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
-                      Complimentary On-Site Parking
-                    </h4>
-                    <p className="text-xs text-[#666666] dark:text-[#A0988A] font-sans mt-0.5">
-                      Convenient dedicated parking right beside our restaurant on Catherine Street Leicester.
-                    </p>
-                  </div>
-                </div>
+                <Link
+                  href="/banqueting#banquet-inquiry"
+                  className="inline-flex items-center gap-2 bg-[#FAF8F5] dark:bg-[#161310] hover:bg-[#F5F1EB] dark:hover:bg-[#1E1A14] text-[#1A1A1A] dark:text-[#F5F1EB] border border-[#E6E0D6] dark:border-[#2C261D] hover:border-[#8C6E2E] dark:hover:border-[#D4AF37] px-6 py-3.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all"
+                >
+                  <Users className="w-4 h-4 text-[#8C6E2E] dark:text-[#D4AF37]" />
+                  <span>Banquet Inquiry</span>
+                </Link>
               </div>
 
               {/* Direct Social Media Channel Connect */}
-              <div className="pt-4">
+              <div className="pt-2">
                 <h4 className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8C6E2E] dark:text-[#D4AF37] font-sans mb-3">
                   CONNECT ON SOCIAL CHANNELS
                 </h4>
@@ -442,9 +394,49 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Right Column (7 Cols): Interactive Contact & Reservation Form */}
-            <div id="book-table" className="lg:col-span-7 scroll-mt-28">
-              <ContactForm />
+            {/* Right Column (6 Cols): 3 Pillar Assurances */}
+            <div className="lg:col-span-6 space-y-4">
+              <div className="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18] shadow-xs">
+                <div className="w-11 h-11 rounded-xl bg-[#E8E1D0] dark:bg-[#201C16] flex items-center justify-center text-[#8C6E2E] dark:text-[#D4AF37] shrink-0">
+                  <ShieldCheck className="w-5 h-5" />
+                </div>
+                <div>
+                  <h4 className="font-playfair text-base font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
+                    100% Dedicated Pure Vegetarian
+                  </h4>
+                  <p className="text-xs sm:text-[13px] text-[#666666] dark:text-[#A0988A] font-sans mt-1 leading-relaxed">
+                    Authentic kitchen sanctum with strict No Onion &amp; No Garlic options (fresh raw vegetables &amp; potatoes).
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18] shadow-xs">
+                <div className="w-11 h-11 rounded-xl bg-[#E8E1D0] dark:bg-[#201C16] flex items-center justify-center text-[#8C6E2E] dark:text-[#D4AF37] shrink-0">
+                  <Users className="w-5 h-5" />
+                </div>
+                <div>
+                  <h4 className="font-playfair text-base font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
+                    Private Luxury Banquet Suite
+                  </h4>
+                  <p className="text-xs sm:text-[13px] text-[#666666] dark:text-[#A0988A] font-sans mt-1 leading-relaxed">
+                    Full audio-visual setup, custom seating layouts, and dedicated silver banquet service.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18] shadow-xs">
+                <div className="w-11 h-11 rounded-xl bg-[#E8E1D0] dark:bg-[#201C16] flex items-center justify-center text-[#8C6E2E] dark:text-[#D4AF37] shrink-0">
+                  <Car className="w-5 h-5" />
+                </div>
+                <div>
+                  <h4 className="font-playfair text-base font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
+                    Complimentary On-Site Parking
+                  </h4>
+                  <p className="text-xs sm:text-[13px] text-[#666666] dark:text-[#A0988A] font-sans mt-1 leading-relaxed">
+                    Convenient dedicated parking right beside our restaurant on Catherine Street Leicester.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -521,69 +513,6 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* ─────────────────────────────────────────────────────────────
-          SECTION 5: FREQUENTLY ASKED QUESTIONS
-      ───────────────────────────────────────────────────────────── */}
-      <section className="relative w-full py-16 sm:py-20 bg-white dark:bg-[#0D0C0A] border-t border-[#E8E2D5] dark:border-[#241F18] transition-colors duration-200">
-        <RoyalBackgroundGlow variant="section" particleCount={14} showMandala={false} />
-
-        <div
-          className="relative z-10 w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10"
-          style={{ maxWidth: "1400px" }}
-        >
-          {/* Section Header */}
-          <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-            <div className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#8C6E2E] dark:text-[#D4AF37] font-sans mb-2">
-              <HelpCircle className="w-3.5 h-3.5" />
-              <span>GUEST INQUIRIES &amp; ASSISTANCE</span>
-            </div>
-            <h2 className="font-playfair text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1A1A1A] dark:text-[#F5F1EB] tracking-tight">
-              Frequently Asked Questions
-            </h2>
-            <p className="font-sans text-xs sm:text-sm text-[#666666] dark:text-[#A0988A] mt-2">
-              Helpful details regarding reservations, dietary accommodations, and banquet hall
-              bookings.
-            </p>
-          </div>
-
-          {/* 2x2 FAQ Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-5xl mx-auto">
-            {FAQS.map((faq, idx) => (
-              <div
-                key={idx}
-                className="card-hover-elevate bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18] rounded-2xl p-6 sm:p-7 shadow-[0_4px_20px_rgba(0,0,0,0.02)] transition-all"
-              >
-                <div className="flex items-start gap-3.5">
-                  <div className="w-8 h-8 rounded-lg bg-[#E8E1D0] dark:bg-[#201C16] border border-[#DDD4BF] dark:border-[#2F2920] flex items-center justify-center shrink-0 text-[#8C6E2E] dark:text-[#D4AF37] font-bold text-xs mt-0.5 font-sans">
-                    0{idx + 1}
-                  </div>
-                  <div>
-                    <h3 className="font-playfair text-base sm:text-lg font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
-                      {faq.question}
-                    </h3>
-                    <p className="font-sans text-xs sm:text-[13px] text-[#555555] dark:text-[#A0988A] leading-relaxed mt-2">
-                      {faq.answer}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {/* Bottom Prompt */}
-          <div className="mt-12 text-center">
-            <p className="text-xs sm:text-sm text-[#666666] dark:text-[#A0988A] font-sans">
-              Have a bespoke request or grand event in mind?{" "}
-              <a
-                href="tel:+441165070296"
-                className="text-[#8C6E2E] dark:text-[#D4AF37] font-bold hover:underline"
-              >
-                Speak directly with our Events Director on 0116 507 0296
-              </a>
-            </p>
-          </div>
-        </div>
-      </section>
     </main>
   );
 }

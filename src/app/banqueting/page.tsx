@@ -25,7 +25,6 @@ import {
   Music,
   Download,
   Wine,
-  HelpCircle,
 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
@@ -149,29 +148,6 @@ const CELEBRATIONS = [
     title: "Corporate Galas & Award Dinners",
     description: "Executive presentation AV, professional staging, and silver-service dining for corporate clients.",
     image: "/images/banquet/real-banquet-hall-2.jpg",
-  },
-];
-
-const FAQS = [
-  {
-    question: "What is the guest capacity of The Grand Maharaja Banquet Hall?",
-    answer:
-      "Our private banquet suite offers an intimate, luxurious setting with round banquet tables, ceremonial staging, and ambient mood lighting. For outdoor catering across the UK, we can cater for bespoke gatherings of all sizes at your private venue.",
-  },
-  {
-    question: "Do you guarantee 100% strict Jain & Swaminarayan food?",
-    answer:
-      "Yes, absolutely. We prepare our dedicated No Onion & No Garlic dishes using fresh, raw vegetables, including fresh potatoes, with dedicated cookware and separate utensils to honor complete dietary purity for Jain and Swaminarayan guests.",
-  },
-  {
-    question: "Can we bring our own external decorators, DJ, or live musicians?",
-    answer:
-      "Yes. While we provide in-house mood lighting, audio setup, and decor coordination, you are welcome to collaborate with external wedding planners, mandap decorators, DJs, and live musicians. We provide seamless access for vendor setup.",
-  },
-  {
-    question: "How far across the UK do you travel for outdoor catering?",
-    answer:
-      "Our mobile catering fleet travels nationwide across England, Wales, and Scotland — regularly catering in London, Birmingham, Manchester, Leeds, Leicester, and countryside estates.",
   },
 ];
 
@@ -768,50 +744,7 @@ export default function BanquetingPage() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────────
-          SECTION 8: FREQUENTLY ASKED BANQUETING QUESTIONS
-      ───────────────────────────────────────────────────────────── */}
-      <section className="relative w-full py-16 sm:py-20 bg-[#F5F1EB]/60 dark:bg-[#14120E] border-t border-[#E8E2D5] dark:border-[#241F18] transition-colors duration-200">
-        <div
-          className="relative z-10 w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10"
-          style={{ maxWidth: "1400px" }}
-        >
-          <div className="text-center max-w-2xl mx-auto mb-12">
-            <div className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[#8C6E2E] dark:text-[#D4AF37] font-sans mb-2">
-              <HelpCircle className="w-3.5 h-3.5" />
-              <span>BANQUETING QUESTIONS</span>
-            </div>
-            <h2 className="font-playfair text-2xl sm:text-3xl lg:text-4xl font-bold text-[#1A1A1A] dark:text-[#F5F1EB] tracking-tight">
-              Banqueting &amp; Catering FAQs
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-            {FAQS.map((faq, idx) => (
-              <div
-                key={idx}
-                className="card-hover-elevate bg-white dark:bg-[#181511] border border-[#EAE4D8] dark:border-[#241F18] rounded-2xl p-6 sm:p-7 shadow-[0_4px_20px_rgba(0,0,0,0.02)]"
-              >
-                <div className="flex items-start gap-3.5">
-                  <div className="w-8 h-8 rounded-lg bg-[#E8E1D0] dark:bg-[#201C16] flex items-center justify-center shrink-0 text-[#8C6E2E] dark:text-[#D4AF37] font-bold text-xs mt-0.5">
-                    0{idx + 1}
-                  </div>
-                  <div>
-                    <h3 className="font-playfair text-base sm:text-lg font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
-                      {faq.question}
-                    </h3>
-                    <p className="font-sans text-xs sm:text-[13px] text-[#555555] dark:text-[#A0988A] leading-relaxed mt-2">
-                      {faq.answer}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ─────────────────────────────────────────────────────────────
-          SECTION 9: BOTTOM FINAL CALL TO ACTION
+          SECTION 8: BOTTOM FINAL CALL TO ACTION
       ───────────────────────────────────────────────────────────── */}
       <section className="relative w-full py-16 sm:py-20 bg-white dark:bg-[#0D0C0A] border-t border-[#E8E2D5] dark:border-[#241F18] transition-colors duration-200">
         <div

@@ -256,7 +256,7 @@ export default function AboutPage() {
                 </p>
                 <p>
                   From our dedicated Jain &amp; Swaminarayan kitchen sanctum prepared strictly with
-                  dedicated cookware utilizing fresh raw vegetables &amp; potatoes without onion or garlic, to our private 80-guest banqueting
+                  dedicated cookware utilizing fresh raw vegetables &amp; potatoes without onion or garlic, to our private luxury banqueting
                   suite and welcoming hearth lounge, we invite you to gather, feast, and celebrate in an
                   atmosphere of enduring warmth and royal hospitality.
                 </p>
@@ -583,7 +583,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-5 left-5 right-5 p-4 rounded-xl bg-white/90 dark:bg-[#181511]/90 backdrop-blur-md border border-[#EAE3D6] dark:border-[#2E281F]">
                   <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#9B7B34] dark:text-[#D4AF37] block">
-                    APPROX 80 ROYAL GUESTS
+                    PRIVATE ROYAL BANQUET SUITE
                   </span>
                   <p className="text-xs sm:text-[13px] font-semibold text-[#1A1A1A] dark:text-[#F5F1EB] mt-0.5">
                     Weddings, receptions, milestone anniversaries &amp; corporate celebrations
@@ -608,7 +608,7 @@ export default function AboutPage() {
                   hall offers an opulent setting bathed in royal elegance.
                 </p>
                 <p>
-                  Accommodating approximately 80 seated guests with bespoke table layouts, attentive silver service,
+                  Accommodating intimate and celebratory gatherings with bespoke table layouts, attentive silver service,
                   and fully personalized multi-course banqueting menus (plus bespoke outdoor catering across the UK),
                   our events team ensures every detail reflects your unique celebration.
                 </p>

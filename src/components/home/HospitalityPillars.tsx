@@ -34,14 +34,14 @@ const PILLARS_DATA = [
     linkColor: "green",
   },
   {
-    badge: "APPROX 80 GUESTS",
+    badge: "PRIVATE BANQUET SUITE",
     badgeType: "white",
     image: "/images/hero/hero-grand-maharaja-at-dusk.png",
     alt: "Royal Banqueting Hall Celebrations at The Grand Maharaja",
     title: "Royal Banqueting",
     hasGreenDot: false,
     description:
-      "Celebrate life's finest milestones in our intimate 80-guest luxury banquet suite in Leicester, or arrange bespoke outdoor catering across the UK.",
+      "Celebrate life's finest milestones in our intimate luxury banquet suite in Leicester, or arrange bespoke outdoor catering across the UK.",
     linkText: "PLAN AN EVENT",
     linkHref: "/banqueting",
     linkColor: "gold",

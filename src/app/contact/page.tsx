@@ -27,7 +27,7 @@ import {
 export const metadata: Metadata = constructMetadata({
   title: "Contact & Table Reservations | The Grand Maharaja Leicester",
   description:
-    "Contact The Grand Maharaja in Leicester for table bookings, banquet hall hire (approx 80 guests), and pure vegetarian outdoor catering across the UK. Visit 209 Catherine St or call 0116 507 0296.",
+    "Contact The Grand Maharaja in Leicester for table bookings, private banquet hall hire, and pure vegetarian outdoor catering across the UK. Visit 209 Catherine St or call 0116 507 0296.",
   pathname: "/contact",
 });
 
@@ -103,7 +103,7 @@ const FAQS = [
   {
     question: "What is the capacity of your private banquet hall?",
     answer:
-      "Our Grand Maharaja Banquet Suite comfortably hosts approximately 80 seated guests with bespoke staging, royal lighting, customizable floral decor, and complete silver-service catering (plus bespoke outdoor catering across the UK).",
+      "Our Grand Maharaja Banquet Suite offers a luxurious private setting with bespoke staging, royal lighting, customizable floral decor, and complete silver-service catering (plus bespoke outdoor catering across the UK).",
   },
   {
     question: "Do you offer pure vegetarian catering outside Leicester?",
@@ -344,7 +344,7 @@ export default function ContactPage() {
                   <Users className="w-5 h-5 text-[#8C6E2E] dark:text-[#D4AF37] shrink-0 mt-0.5" />
                   <div>
                     <h4 className="font-playfair text-sm font-bold text-[#1A1A1A] dark:text-[#F5F1EB]">
-                      Approx 80 Guests Private Banquet Suite
+                      Private Luxury Banquet Suite
                     </h4>
                     <p className="text-xs text-[#666666] dark:text-[#A0988A] font-sans mt-0.5">
                       Full audio-visual setup, custom seating layouts, and dedicated silver banquet service.

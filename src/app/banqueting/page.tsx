@@ -32,15 +32,15 @@ import {
 export const metadata: Metadata = constructMetadata({
   title: "Royal Banqueting Hall Hire & Outdoor Catering UK | The Grand Maharaja",
   description:
-    "Host celebrations and private banquets at The Grand Maharaja in Leicester. Luxury 80-guest banquet hall hire and nationwide pure vegetarian outdoor catering across the UK.",
+    "Host celebrations and private banquets at The Grand Maharaja in Leicester. Luxury private banquet hall hire and nationwide pure vegetarian outdoor catering across the UK.",
   pathname: "/banqueting",
 });
 
 const BANQUET_HIGHLIGHTS = [
   {
     icon: Users,
-    number: "80 Approx",
-    title: "Suite Seated Capacity",
+    number: "Private",
+    title: "Luxury Banquet Suite",
     description: "Opulent Leicester private suite configured for celebrations & intimate milestone gatherings.",
   },
   {
@@ -187,7 +187,7 @@ const FAQS = [
   {
     question: "What is the guest capacity of The Grand Maharaja Banquet Hall?",
     answer:
-      "Our private banquet suite comfortably accommodates approximately 80 seated dining guests with round banquet tables, ceremonial staging, and ambient mood lighting. For outdoor catering across the UK, we can cater for bespoke gatherings of all sizes at your private venue.",
+      "Our private banquet suite offers an intimate, luxurious setting with round banquet tables, ceremonial staging, and ambient mood lighting. For outdoor catering across the UK, we can cater for bespoke gatherings of all sizes at your private venue.",
   },
   {
     question: "Do you guarantee 100% strict Jain & Swaminarayan food?",
@@ -278,7 +278,7 @@ export default function BanquetingPage() {
 
           {/* Hero Subtitle */}
           <p className="font-sans text-sm sm:text-base md:text-lg text-[#E5DFD5] max-w-2xl leading-relaxed drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)]">
-            An intimate 80-guest luxury banquet suite in Leicester honoring sacred vegetarian
+            An intimate luxury banquet suite in Leicester honoring sacred vegetarian
             culinary traditions, paired with bespoke outdoor catering delivered anywhere across the
             United Kingdom.
           </p>
@@ -379,7 +379,7 @@ export default function BanquetingPage() {
                 </h2>
                 <p className="font-sans text-xs sm:text-sm text-[#555555] dark:text-[#A0988A] leading-relaxed mt-4">
                   Nestled within our flagship sanctuary on Catherine Street, Leicester, our luxury
-                  banquet suite offers an unforgettable setting for approximately 80 seated dining guests. Crafted
+                  banquet suite offers an unforgettable private setting for your special celebrations. Crafted
                   with shimmering gold trim, crystal chandeliers, and complete privacy, it is the
                   preferred hall for celebrations, pre-wedding sangeets, and milestone
                   anniversaries (with bespoke outdoor catering available across the UK).

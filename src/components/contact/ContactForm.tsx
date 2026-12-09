@@ -167,8 +167,8 @@ export function ContactForm() {
               className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] focus:bg-white dark:focus:bg-[#161310] transition-all duration-200 cursor-pointer"
             >
               <option value="Table Dining Reservation">Table Dining Reservation</option>
-              <option value="Private Banquet Suite Hire (Approx 80 Guests)">
-                Private Banquet Suite Hire (Approx 80 Guests)
+              <option value="Private Banquet Suite Hire">
+                Private Banquet Suite Hire
               </option>
               <option value="Outdoor Event Catering Across UK">
                 Outdoor Event Catering Across UK

@@ -49,7 +49,7 @@ export function BanquetingForm() {
           phone: "",
           eventDate: "",
           eventType: "Wedding Reception",
-          guestCount: "80 – 120 Guests",
+          guestCount: "50",
           serviceNeeded: "Leicester Banqueting Suite + Royal Catering",
           dietarySanctum: "Standard Pure Vegetarian + Jain Options",
           specialRequests: "",
@@ -222,7 +222,7 @@ export function BanquetingForm() {
               className="w-full bg-[#FAF8F5] dark:bg-[#12100D] border border-[#E6E0D6] dark:border-[#2C261D] rounded-xl px-4 py-3.5 text-xs sm:text-sm text-[#1A1A1A] dark:text-[#F5F1EB] focus:outline-none focus:border-[#9B7B34] dark:focus:border-[#D4AF37] cursor-pointer"
             >
               <option value="Leicester Banqueting Suite + Royal Catering">
-                The Grand Maharaja Suite Leicester (Approx 80 Guests)
+                The Grand Maharaja Suite Leicester (Private Banquet Suite)
               </option>
               <option value="Outdoor Catering at My Venue across the UK">
                 Outdoor Catering at My Venue across the UK

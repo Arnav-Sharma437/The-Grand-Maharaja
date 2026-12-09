@@ -187,7 +187,7 @@ export function HeroBanner() {
         </div>
 
         {/* Bottom Floating Booking Bar ("SWIFT BOOKING DESK") - 1400px Container */}
-        <div className="w-full mt-12 sm:mt-16">
+        <div id="enquiry" className="w-full mt-12 sm:mt-16 scroll-mt-24">
           <div
             className="card-hover-elevate w-full bg-[#181511]/92 backdrop-blur-md rounded-2xl p-5 sm:p-7 lg:p-8 shadow-[0_12px_45px_rgba(0,0,0,0.6)] border border-[#2C261D] hover:border-[#9B7B34]/50 transition-all duration-300"
           >

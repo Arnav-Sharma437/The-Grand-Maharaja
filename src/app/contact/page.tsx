@@ -302,7 +302,7 @@ export default function ContactPage() {
       ───────────────────────────────────────────────────────────── */}
       <section
         id="inquiry-form"
-        className="relative w-full py-16 sm:py-20 lg:py-24 bg-white dark:bg-[#0D0C0A] transition-colors duration-200"
+        className="relative w-full py-16 sm:py-20 lg:py-24 bg-white dark:bg-[#0D0C0A] transition-colors duration-200 scroll-mt-24"
       >
         <RoyalBackgroundGlow variant="section" particleCount={16} showMandala={false} />
 
@@ -443,7 +443,7 @@ export default function ContactPage() {
             </div>
 
             {/* Right Column (7 Cols): Interactive Contact & Reservation Form */}
-            <div className="lg:col-span-7">
+            <div id="book-table" className="lg:col-span-7 scroll-mt-28">
               <ContactForm />
             </div>
           </div>

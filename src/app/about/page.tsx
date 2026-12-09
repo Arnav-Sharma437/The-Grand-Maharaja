@@ -642,7 +642,7 @@ export default function AboutPage() {
               {/* Inquiry Link */}
               <div className="mt-8">
                 <Link
-                  href="/#banquets"
+                  href="/banqueting#banquet-inquiry"
                   className="shimmer-hover inline-flex items-center gap-2 px-6 py-3.5 bg-[#1A1A1A] hover:bg-[#2C2C2C] dark:bg-[#8C6E2E] dark:hover:bg-[#A38137] text-white text-xs sm:text-[13px] font-bold uppercase tracking-wider rounded-xl shadow-md hover:shadow-xl transition-all duration-200"
                 >
                   <Calendar className="w-4 h-4 text-[#C5A880] dark:text-white" />
@@ -763,7 +763,7 @@ export default function AboutPage() {
             </a>
 
             <Link
-              href="/#banquets"
+              href="/banqueting#banquet-inquiry"
               className="inline-flex items-center gap-2.5 px-7 py-3.5 bg-white dark:bg-[#1E1A14] text-[#1A1A1A] dark:text-[#F5F1EB] border border-[#E0D8CA] dark:border-[#2C261D] hover:border-[#7D6328] hover:shadow-md hover:-translate-y-0.5 active:translate-y-0 text-xs sm:text-[13px] font-bold uppercase tracking-wider rounded-xl shadow-sm transition-all duration-200"
             >
               <Calendar className="w-4 h-4 text-[#7D6328] dark:text-[#D4AF37]" />

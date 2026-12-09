@@ -664,7 +664,7 @@ export default function BanquetingPage() {
       ───────────────────────────────────────────────────────────── */}
       <section
         id="banquet-inquiry"
-        className="relative w-full py-16 sm:py-20 lg:py-24 bg-white dark:bg-[#0D0C0A] transition-colors duration-200"
+        className="relative w-full py-16 sm:py-20 lg:py-24 bg-white dark:bg-[#0D0C0A] transition-colors duration-200 scroll-mt-24"
       >
         <RoyalBackgroundGlow variant="section" particleCount={16} showMandala={false} />
 

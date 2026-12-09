@@ -8,7 +8,6 @@ import {
   Sparkles,
   ShieldCheck,
   Utensils,
-  Users,
   Clock,
   ArrowRight,
   Flame,
@@ -45,13 +44,6 @@ const HERITAGE_STATS = [
     title: "Jain & Swaminarayan",
     description: "Strict dietary care with specialized cookware & utensils",
     highlight: "Zero Alliums",
-  },
-  {
-    icon: Users,
-    statNumber: "80 Approx",
-    title: "Banquet Suite",
-    description: "Opulent private suite for celebrations & milestone events",
-    highlight: "Royal Elegance",
   },
   {
     icon: Clock,
@@ -196,8 +188,8 @@ export default function AboutPage() {
           className="w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10"
           style={{ maxWidth: "1400px" }}
         >
-          {/* 4 Core Heritage Stat Cards */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 items-stretch">
+          {/* 3 Core Heritage Stat Cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6 items-stretch">
             {HERITAGE_STATS.map((stat, idx) => {
               const Icon = stat.icon;
               return (

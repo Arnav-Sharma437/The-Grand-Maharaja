@@ -73,11 +73,6 @@ const HALL_AMENITIES = [
     description: "High-fidelity surround sound system, wireless microphones, and HD presentation setup.",
   },
   {
-    icon: Users,
-    title: "Private VIP & Bridal Suite",
-    description: "Dedicated dressing sanctuary with private entrance and personal vanity amenities.",
-  },
-  {
     icon: Car,
     title: "Complimentary On-Site Parking",
     description: "Dedicated parking directly adjoining our venue on Catherine Street Leicester.",
@@ -338,7 +333,7 @@ export default function BanquetingPage() {
                   return (
                     <div
                       key={idx}
-                      className="p-4 rounded-xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18]"
+                      className="p-4 rounded-xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18] sm:last:col-span-2"
                     >
                       <div className="flex items-center gap-2.5 mb-1.5">
                         <Icon className="w-4 h-4 text-[#8C6E2E] dark:text-[#D4AF37]" />

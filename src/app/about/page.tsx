@@ -490,7 +490,7 @@ export default function AboutPage() {
               </div>
 
               <h2 className="font-playfair text-3xl sm:text-4xl lg:text-[44px] font-bold text-[#1A1A1A] dark:text-[#F5F1EB] tracking-tight leading-tight">
-                Handcrafted Dahi Puri &amp; Pure Sanctum
+                Dedicated Jain &amp; Swaminarayan Sanctum
               </h2>
 
               <div className="space-y-4 mt-6 font-sans text-xs sm:text-sm text-[#555555] dark:text-[#A8A194] leading-relaxed">
@@ -537,8 +537,8 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="group relative rounded-3xl overflow-hidden border border-[#E6E0D4] dark:border-[#2C261D] shadow-[0_12px_40px_rgba(0,0,0,0.08)] dark:shadow-[0_12px_40px_rgba(0,0,0,0.5)] h-[360px] sm:h-[440px]">
                 <Image
-                  src="/images/food/authentic-dahi-puri.png"
-                  alt="Handcrafted Dahi Puri at The Grand Maharaja"
+                  src="/images/about/about-jain-culinary-sanctum.jpg"
+                  alt="Specialized Jain and Swaminarayan Kitchen Sanctum at The Grand Maharaja"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                   sizes="(max-width: 1024px) 100vw, 650px"
@@ -546,10 +546,10 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
                 <div className="absolute bottom-5 left-5 right-5 p-4 rounded-xl bg-white/90 dark:bg-[#181511]/90 backdrop-blur-md border border-[#EAE3D6] dark:border-[#2E281F]">
                   <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#059669] dark:text-[#34D399] block">
-                    HANDCRAFTED DAHI PURI &bull; NO ONION &amp; GARLIC
+                    SANCTITY GUARANTEED
                   </span>
                   <p className="text-xs sm:text-[13px] font-semibold text-[#1A1A1A] dark:text-[#F5F1EB] mt-0.5">
-                    Freshly prepared with zero onion &amp; garlic in 100% dedicated cookware
+                    100% Dedicated utensils, separate tawas &amp; sacred Sattvic ingredients
                   </p>
                 </div>
               </div>

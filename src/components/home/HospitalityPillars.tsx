@@ -21,11 +21,11 @@ const PILLARS_DATA = [
     linkColor: "gold",
   },
   {
-    badge: "NO ONION & NO GARLIC",
+    badge: "100% DEDICATED SANCTUM",
     badgeType: "green",
-    image: "/images/food/authentic-dahi-puri.png",
-    alt: "Handcrafted Dahi Puri at The Grand Maharaja",
-    title: "Handcrafted Dahi Puri",
+    image: "/images/about/about-jain-culinary-sanctum.jpg",
+    alt: "No Onion & No Garlic - Jain and Swaminarayan Kitchen Sanctum",
+    title: "Jain & Swaminarayan",
     hasGreenDot: true,
     description:
       "Specially prepared in dedicated cookware without onion or garlic, utilizing fresh raw garden vegetables and potatoes cooked to order with zero compromise on taste.",

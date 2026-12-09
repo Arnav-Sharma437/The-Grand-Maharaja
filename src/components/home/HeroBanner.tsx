@@ -14,7 +14,7 @@ const REAL_HERO_IMAGES = [
     label: "Catherine St Facade",
   },
   {
-    src: "/images/hero/hero-slider-royal-ambiance-1.jpg",
+    src: "/images/hero/real-dining-hall.jpg",
     alt: "The Grand Maharaja Imperial Dining Hall & Chandeliers",
     label: "Imperial Dining Hall",
   },

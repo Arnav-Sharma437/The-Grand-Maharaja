@@ -91,7 +91,7 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
     id: "photo-3",
     type: "photo",
     title: "Dining Ambiance & Bar Lounge",
-    imageUrl: "/images/hero/hero-slider-dining-experience-3.jpg",
+    imageUrl: "/images/food/tgm_about_cozy_lounge.jpg",
     category: "dining",
     caption:
       "The majestic bar and dining room illuminated at dusk, serving signature non-alcoholic creations and imperial spirits.",
@@ -100,7 +100,7 @@ const INITIAL_MEDIA_ITEMS: GalleryItem[] = [
     id: "photo-6",
     type: "photo",
     title: "Imperial Dining Hall Architecture",
-    imageUrl: "/images/hero/hero-grand-maharaja-at-dusk.png",
+    imageUrl: "/images/hero/real-dining-hall.jpg",
     category: "dining",
     caption:
       "Expansive dining floor welcoming families and food lovers from all over Leicester and the UK.",

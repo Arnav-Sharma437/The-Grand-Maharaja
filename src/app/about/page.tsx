@@ -338,7 +338,7 @@ export default function AboutPage() {
               {/* Image 2: Luxurious Bar & Dining Ambiance */}
               <div className="group relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#E6E0D4] dark:border-[#2C261D] shadow-md h-[180px] sm:h-[220px]">
                 <Image
-                  src="/images/hero/hero-slider-dining-experience-3.jpg"
+                  src="/images/food/tgm_about_cozy_lounge.jpg"
                   alt="Luxurious Dining Ambiance & Bar Display at The Grand Maharaja"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
@@ -358,7 +358,7 @@ export default function AboutPage() {
               {/* Image 3: Elegant Dining Interior */}
               <div className="group relative rounded-2xl sm:rounded-3xl overflow-hidden border border-[#E6E0D4] dark:border-[#2C261D] shadow-md h-[180px] sm:h-[220px]">
                 <Image
-                  src="/images/hero/hero-slider-royal-ambiance-1.jpg"
+                  src="/images/hero/real-dining-hall.jpg"
                   alt="Elegant Restaurant Dining Interior at The Grand Maharaja"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"

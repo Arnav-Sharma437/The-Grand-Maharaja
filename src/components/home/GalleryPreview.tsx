@@ -31,7 +31,7 @@ const FEATURED_MOMENTS = [
   {
     title: "The Grand Maharaja Dining Hall",
     category: "Ambiance",
-    image: "/images/hero/hero-grand-maharaja-at-dusk.png",
+    image: "/images/hero/real-dining-hall.jpg",
     isReel: false,
   },
   {
@@ -45,7 +45,7 @@ const FEATURED_MOMENTS = [
   {
     title: "Dining Ambiance & Bar",
     category: "Evening Ambiance",
-    image: "/images/hero/hero-slider-dining-experience-3.jpg",
+    image: "/images/food/tgm_about_cozy_lounge.jpg",
     isReel: false,
   },
 ];

@@ -55,6 +55,14 @@ function InstagramIcon({ className = "w-5 h-5" }: { className?: string }) {
   );
 }
 
+function TikTokIcon({ className = "w-5 h-5" }: { className?: string }) {
+  return (
+    <svg className={className} fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+    </svg>
+  );
+}
+
 const CONTACT_INFO_CARDS = [
   {
     icon: MapPin,
@@ -370,7 +378,7 @@ export default function ContactPage() {
                 <h4 className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#8C6E2E] dark:text-[#D4AF37] font-sans mb-3">
                   CONNECT ON SOCIAL CHANNELS
                 </h4>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {/* Facebook Card */}
                   <a
                     href={SITE_CONFIG.social.facebook}
@@ -404,6 +412,26 @@ export default function ContactPage() {
                     <div>
                       <span className="text-xs font-bold text-[#1A1A1A] dark:text-[#F5F1EB] block leading-tight">
                         Instagram
+                      </span>
+                      <span className="text-[10.5px] text-[#8C6E2E] dark:text-[#D4AF37] block font-sans">
+                        @thegrandmaharaja &rarr;
+                      </span>
+                    </div>
+                  </a>
+
+                  {/* TikTok Card */}
+                  <a
+                    href={SITE_CONFIG.social.tiktok}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-3 p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-[#14120E] border border-[#EAE4D8] dark:border-[#241F18] hover:border-[#8C6E2E] dark:hover:border-[#D4AF37] hover:scale-[1.02] transition-all group"
+                  >
+                    <div className="w-9 h-9 rounded-lg bg-[#E8E1D0] dark:bg-[#201C16] flex items-center justify-center text-[#8C6E2E] dark:text-[#D4AF37] group-hover:bg-[#8C6E2E] group-hover:text-white dark:group-hover:bg-[#D4AF37] dark:group-hover:text-[#12100D] transition-colors">
+                      <TikTokIcon className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <span className="text-xs font-bold text-[#1A1A1A] dark:text-[#F5F1EB] block leading-tight">
+                        TikTok
                       </span>
                       <span className="text-[10.5px] text-[#8C6E2E] dark:text-[#D4AF37] block font-sans">
                         @thegrandmaharaja &rarr;

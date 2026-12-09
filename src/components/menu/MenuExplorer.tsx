@@ -14,6 +14,8 @@ import {
   X,
   Sparkles,
   ArrowRight,
+  AlertCircle,
+  CalendarCheck,
 } from "lucide-react";
 import {
   FOOD_CATEGORIES,
@@ -377,6 +379,38 @@ export function MenuExplorer() {
               ))}
             </div>
 
+            {/* Menu Categories Quick-Jump Bar (Right below Popular) */}
+            {filteredCategories.length > 0 && (
+              <div className="mt-4 pt-3.5 border-t border-[#EAE3D6]/60 dark:border-[#241E15]">
+                <div className="flex items-center gap-2 mb-2">
+                  <span className="text-[10.5px] font-bold uppercase tracking-wider text-[#8C6E2E] dark:text-[#D4AF37]">
+                    CATEGORIES ({filteredCategories.length}):
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                  {filteredCategories.map((cat) => (
+                    <button
+                      key={`nav-${cat.id}`}
+                      type="button"
+                      onClick={() => {
+                        setOpenCategories((prev) => ({ ...prev, [cat.id]: true }));
+                        const el = document.getElementById(cat.id);
+                        if (el) {
+                          el.scrollIntoView({ behavior: "smooth", block: "start" });
+                        }
+                      }}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#FAF6EE] dark:bg-[#1E1A14] hover:bg-[#9B7B34] hover:text-white dark:hover:bg-[#D4AF37] dark:hover:text-[#12100D] text-[#3A3226] dark:text-[#E5DFD5] border border-[#E2D8C8] dark:border-[#2E271E] text-[11px] font-semibold tracking-wide transition-all duration-150 cursor-pointer group/cat"
+                    >
+                      <span>{cat.title}</span>
+                      <span className="text-[9.5px] px-1.5 py-0.2 rounded-full bg-white/80 dark:bg-[#12100D]/80 text-[#8C6E2E] dark:text-[#D4AF37] group-hover/cat:bg-black/20 group-hover/cat:text-white dark:group-hover/cat:text-[#12100D] font-bold">
+                        {cat.items.length}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {/* Cross-Tab Match Helper Notification (e.g. if user searched beer on food tab) */}
             {crossTabMatches && crossTabMatches.count > 0 && (
               <div className="mt-3.5 p-3 rounded-xl bg-[#FAF4E8] dark:bg-[#221B13] border border-[#E8DFC9] dark:border-[#382C1E] flex items-center justify-between text-xs sm:text-[13px] text-[#6A5323] dark:text-[#D4AF37]">
@@ -403,24 +437,45 @@ export function MenuExplorer() {
         className="w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 py-10 sm:py-12 lg:py-16"
         style={{ maxWidth: "1400px" }}
       >
-        {/* Official Allergen & Dietary Guide (From Official Menu PDF) */}
-        <div className="mb-8 p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#15120E] border border-[#E6DEC9] dark:border-[#2A2318] shadow-xs flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        {/* Official Allergen, Dietary & Spice Level Guide */}
+        <div className="mb-8 p-4 sm:p-5 rounded-2xl bg-white dark:bg-[#15120E] border border-[#E6DEC9] dark:border-[#2A2318] shadow-xs space-y-4">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="font-bold text-[#8C6E2E] dark:text-[#D4AF37] uppercase tracking-wider text-[11px] mr-1">
-              Dietary Indicators:
+              Dietary &amp; Spice Indicators:
             </span>
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF0E6] dark:bg-[#2A2015] text-[#B45309] dark:text-[#F59E0B] border border-[#FDE68A] dark:border-[#78350F] font-bold text-[10px]">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF0E6] dark:bg-[#2A2015] text-[#B45309] dark:text-[#F59E0B] border border-[#FDE68A] dark:border-[#78350F] font-bold text-[10.5px]">
               <span className="font-extrabold">OG</span> No Onion No Garlic Available
             </span>
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF0E6] dark:bg-[#2A2015] text-[#B45309] dark:text-[#F59E0B] border border-[#FDE68A] dark:border-[#78350F] font-bold text-[10px]">
-              <span className="font-extrabold">D</span> Contains Dairy
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF0E6] dark:bg-[#2A2015] text-[#B45309] dark:text-[#F59E0B] border border-[#FDE68A] dark:border-[#78350F] font-bold text-[10.5px]">
+              <span className="font-extrabold">D</span> Contain Dairy Products
             </span>
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF0E6] dark:bg-[#2A2015] text-[#B45309] dark:text-[#F59E0B] border border-[#FDE68A] dark:border-[#78350F] font-bold text-[10px]">
-              <span className="font-extrabold">N</span> Contains Nuts
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF0E6] dark:bg-[#2A2015] text-[#B45309] dark:text-[#F59E0B] border border-[#FDE68A] dark:border-[#78350F] font-bold text-[10.5px]">
+              <span className="font-extrabold">N</span> Contain Nuts
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF4E6] dark:bg-[#2A2313] text-[#8C6E2E] dark:text-[#FDE68A] border border-[#D4AF37]/50 font-bold text-[10.5px]">
+              <span role="img" aria-label="Maharaja Special">👑</span> Maharaja Special
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF8F5] dark:bg-[#1E1A14] text-[#333] dark:text-[#F5F1EB] border border-[#E8E2D5] dark:border-[#2C261D] font-bold text-[10.5px]">
+              <span>🌶️</span> Mild
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF8F5] dark:bg-[#1E1A14] text-[#333] dark:text-[#F5F1EB] border border-[#E8E2D5] dark:border-[#2C261D] font-bold text-[10.5px]">
+              <span>🌶️🌶️</span> Medium
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF8F5] dark:bg-[#1E1A14] text-[#333] dark:text-[#F5F1EB] border border-[#E8E2D5] dark:border-[#2C261D] font-bold text-[10.5px]">
+              <span>🌶️🌶️🌶️</span> Hot
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAF8F5] dark:bg-[#1E1A14] text-[#333] dark:text-[#F5F1EB] border border-[#E8E2D5] dark:border-[#2C261D] font-bold text-[10.5px]">
+              <span>🌶️🌶️🌶️🌶️</span> Extra Hot
             </span>
           </div>
-          <div className="text-[11px] text-[#666666] dark:text-[#A0988A] leading-relaxed max-w-lg md:text-right">
-            <strong>Allergy Notice:</strong> If you have allergies (Gluten, Soya, Dairy, Celery, Nuts), please inform our team upon ordering.
+
+          {/* Bright Highlighted Allergy Notice */}
+          <div className="p-3 sm:p-3.5 rounded-xl bg-[#FEF3C7] dark:bg-[#2A1F0D] border border-[#F59E0B]/60 dark:border-[#F59E0B]/50 flex items-center gap-2.5 text-xs sm:text-[13px] font-semibold text-[#92400E] dark:text-[#FDE68A] shadow-xs">
+            <AlertCircle className="w-4 h-4 text-[#D97706] dark:text-[#FBBF24] shrink-0" />
+            <span>
+              <strong className="uppercase tracking-wider mr-1.5 text-[#78350F] dark:text-[#FCD34D]">Allergy Notice:</strong>
+              If you have any allergies please inform our team upon ordering.
+            </span>
           </div>
         </div>
 
@@ -602,6 +657,15 @@ export function MenuExplorer() {
             })}
           </div>
         )}
+
+        {/* Bottom Bright Allergy Notice (Always Visible) */}
+        <div className="mt-10 p-4 sm:p-5 rounded-2xl bg-[#FEF3C7] dark:bg-[#2A1F0D] border-2 border-[#F59E0B]/60 dark:border-[#F59E0B]/50 flex flex-col sm:flex-row items-center justify-center gap-2.5 text-center sm:text-left text-xs sm:text-sm font-semibold text-[#92400E] dark:text-[#FDE68A] shadow-md">
+          <AlertCircle className="w-5 h-5 text-[#D97706] dark:text-[#FBBF24] shrink-0" />
+          <span>
+            <strong className="uppercase tracking-wider mr-1.5 text-[#78350F] dark:text-[#FCD34D]">Allergy Notice:</strong>
+            If you have any allergies please inform our team upon ordering.
+          </span>
+        </div>
       </div>
 
       {/* 4. Bottom Table Reservation Banner */}
@@ -621,17 +685,25 @@ export function MenuExplorer() {
           </p>
 
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3.5">
+            <Link
+              href="/contact#book-table"
+              className="shimmer-hover inline-flex items-center gap-2 px-7 py-3.5 bg-gradient-to-r from-[#8C6E2E] via-[#A38137] to-[#8C6E2E] hover:from-[#A38137] hover:to-[#8C6E2E] text-white text-xs sm:text-[13px] font-bold uppercase tracking-wider rounded-xl shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200"
+            >
+              <CalendarCheck className="w-4 h-4" />
+              <span>BOOK A TABLE</span>
+            </Link>
+
             <a
               href="tel:+01165070296"
-              className="shimmer-hover inline-flex items-center gap-2 px-6 py-3 bg-[#7D6328] hover:bg-[#6B531F] dark:bg-[#8C6E2E] dark:hover:bg-[#A38137] text-white text-xs sm:text-[12.5px] font-bold uppercase tracking-wider rounded-xl shadow-md hover:shadow-lg transition-all duration-200"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-white dark:bg-[#1E1A14] text-[#1A1A1A] dark:text-[#F5F1EB] border border-[#E0D8CA] dark:border-[#2C261D] hover:border-[#8C6E2E] dark:hover:border-[#D4AF37] text-xs sm:text-[12.5px] font-bold uppercase tracking-wider rounded-xl shadow-sm transition-all duration-200"
             >
-              <Phone className="w-3.5 h-3.5" />
+              <Phone className="w-3.5 h-3.5 text-[#8C6E2E] dark:text-[#D4AF37]" />
               <span>CALL +0116 507 0296</span>
             </a>
 
             <Link
-              href="/#banquets"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-white dark:bg-[#1E1A14] text-[#1A1A1A] dark:text-[#F5F1EB] border border-[#E0D8CA] dark:border-[#2C261D] hover:border-[#7D6328] text-xs sm:text-[12.5px] font-bold uppercase tracking-wider rounded-xl shadow-sm transition-all duration-200"
+              href="/banqueting"
+              className="inline-flex items-center gap-2 px-6 py-3.5 bg-white dark:bg-[#1E1A14] text-[#1A1A1A] dark:text-[#F5F1EB] border border-[#E0D8CA] dark:border-[#2C261D] hover:border-[#7D6328] dark:hover:border-[#D4AF37] text-xs sm:text-[12.5px] font-bold uppercase tracking-wider rounded-xl shadow-sm transition-all duration-200"
             >
               <Calendar className="w-3.5 h-3.5 text-[#7D6328] dark:text-[#D4AF37]" />
               <span>PLAN A BANQUET</span>

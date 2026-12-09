@@ -15,7 +15,7 @@ const PILLARS_DATA = [
     title: "Pure Vegetarian Artistry",
     hasGreenDot: false,
     description:
-      "An imperial symphony of hand-ground spices, slow-simmered daals, rich paneer gravies, and fresh tandoori breads honouring ancient Indian gastronomic heritage.",
+      "An imperial symphony of Indian Special Masala & Chef's Special Masalas, slow-simmered daals, rich paneer gravies, and fresh tandoori breads honouring ancient Indian gastronomic heritage.",
     linkText: "EXPLORE ROYAL MENUS",
     linkHref: "/menu",
     linkColor: "gold",

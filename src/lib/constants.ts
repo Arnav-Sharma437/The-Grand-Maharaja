@@ -22,6 +22,7 @@ export const SITE_CONFIG = {
   social: {
     facebook: "https://www.facebook.com/profile.php?id=61574447404571",
     instagram: "https://www.instagram.com/thegrandmaharaja?cplk=amk1bTA4cXRwNjBy",
+    tiktok: "https://www.tiktok.com/@thegrandmaharaja?_r=1&_t=ZN-9BeKH39gdM6",
     instagramHandle: "@thegrandmaharaja",
   },
 } as const;

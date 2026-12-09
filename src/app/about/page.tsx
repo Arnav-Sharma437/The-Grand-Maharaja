@@ -25,7 +25,7 @@ import {
 export const metadata: Metadata = constructMetadata({
   title: "About Our Royal Heritage & Story",
   description:
-    "Learn about The Grand Maharaja in Leicester — an authentic sanctuary of North Indian & Gujarati vegetarian fine gastronomy, dedicated Jain kitchen sanctum, and royal banqueting.",
+    "Learn about The Grand Maharaja in Leicester — an authentic sanctuary of Indo-Chinese, Chaats, North Indian, South Indian & Gujarati vegetarian fine gastronomy, dedicated Jain kitchen sanctum, and royal banqueting.",
   pathname: "/about",
 });
 
@@ -154,8 +154,8 @@ export default function AboutPage() {
 
           {/* Authentic Hero Lead Paragraph */}
           <p className="font-playfair text-base sm:text-xl lg:text-[22px] text-[#F3E5AB] max-w-4xl mx-auto leading-relaxed italic font-normal">
-            &ldquo;A royal sanctuary of authentic North Indian &amp; Gujarati fine vegetarian gastronomy,
-            sacred hand-ground spices, and generational Indian warmth in the heart of Leicester.&rdquo;
+            &ldquo;A royal sanctuary of Indo-Chinese, Chaats, North Indian, South Indian &amp; Gujarati fine vegetarian gastronomy,
+            Indian Special Masala &amp; Chef&apos;s Special Masalas, and generational Indian warmth in the heart of Leicester.&rdquo;
           </p>
 
           {/* Dual Royal CTAs */}
@@ -273,7 +273,7 @@ export default function AboutPage() {
                       Master Culinary Chefs
                     </h4>
                     <p className="text-[11.5px] text-[#666] dark:text-[#999] leading-snug mt-0.5">
-                      Generational North Indian &amp; Gujarati craftsmanship
+                      Generational Indo-Chinese, Chaats, North Indian, South Indian &amp; Gujarati craftsmanship
                     </p>
                   </div>
                 </div>
@@ -429,8 +429,8 @@ export default function AboutPage() {
                   royal culinary traditions passed down through generations of culinary masters.
                 </p>
                 <p>
-                  From the velvety richness of Shahi Paneer and rich Kaju curries to regional
-                  North Indian delicacies, sizzling tandoor naans, and vibrant street chaats, our
+                  From the velvety richness of Shahi Paneer and rich Kaju curries to Indo-Chinese,
+                  Chaats, North Indian, South Indian &amp; Gujarati delicacies, sizzling tandoor naans, our
                   kitchen celebrates the richness of Indian regional cooking with modern luxury
                   refinement.
                 </p>

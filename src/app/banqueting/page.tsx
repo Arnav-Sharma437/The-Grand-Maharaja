@@ -17,7 +17,6 @@ import {
   Flame,
   Award,
   HeartHandshake,
-  CheckCircle2,
   Calendar,
   Utensils,
   Car,
@@ -102,16 +101,6 @@ const PACKAGES = [
     badge: "Intimate Occasions",
     description:
       "A refined banquet spread designed for family anniversaries, milestone birthdays, and religious satsangs.",
-    features: [
-      "Welcome royal fruit mocktails on guest arrival",
-      "2 Gourmet handcrafted vegetarian appetizers",
-      "2 Imperial main curries (Paneer & seasonal vegetable)",
-      "Slow-simmered Gujarati daal or Punjabi dal makhani",
-      "Fragrant basmati jeera pulao with crisp papadums",
-      "Fresh tandoori naans & hot rotlis baked to order",
-      "1 Artisanal dessert (Warm gulab jamun or kulfi)",
-      "Standard banquet linen, cutlery, and glassware setup",
-    ],
     highlight: false,
   },
   {
@@ -119,16 +108,6 @@ const PACKAGES = [
     badge: "MOST POPULAR FOR WEDDINGS",
     description:
       "Our signature celebration package featuring live cooking stations, multi-course feast, and ambient venue styling.",
-    features: [
-      "Champagne flute botanical mocktails with dry-ice mist",
-      "4 Gourmet appetizers including clay-oven skewers & street chaat",
-      "3 Imperial main curries (Shahi paneer, kofta special, dal tadka)",
-      "Zafrani dum biryani served with chilled spiced boondi raita",
-      "Assorted artisanal hearth breads (Garlic coriander naan, laccha paratha)",
-      "2 Royal confections (Slow-simmered saffron jamun & pistachio kulfi)",
-      "Dedicated banqueting supervisor & professional silver-service waitstaff",
-      "Ambient architectural LED hall lighting & stage coordination",
-    ],
     highlight: true,
   },
   {
@@ -136,16 +115,6 @@ const PACKAGES = [
     badge: "The Ultimate Royal Celebration",
     description:
       "The pinnacle of Indian culinary banqueting with live interactive cooking stations, premium decor, and VIP silver service.",
-    features: [
-      "Live welcome mocktail bar with exotic fruit infusions",
-      "6 Gourmet appetizers with Live Clay Tandoor Hearth & Live Chaat Counter",
-      "4 Imperial curries (Paneer lababdar, dum aloo, Rajasthani gatta, dal)",
-      "Royal Kashmiri pulao & Hyderabadi vegetable dum biryani",
-      "Full assortment of fresh hearth rotis, missi rotis, and kulchas",
-      "3 Grand desserts (Gulab jamun, royal kulfi delight, rose falooda)",
-      "Full bridal suite access & ceremonial stage coordination",
-      "Personalized printed menu cards & dedicated VIP table service",
-    ],
     highlight: false,
   },
 ];
@@ -608,23 +577,13 @@ export default function BanquetingPage() {
                     {pkg.name}
                   </h3>
 
-                  <p className="text-xs text-[#666] dark:text-[#A0988A] font-sans leading-relaxed mb-6">
+                  <p className="text-xs sm:text-[13px] text-[#666] dark:text-[#A0988A] font-sans leading-relaxed">
                     {pkg.description}
                   </p>
-
-                  {/* Features List */}
-                  <div className="space-y-3 pt-4 border-t border-[#EAE4D8] dark:border-[#282218]">
-                    {pkg.features.map((feature, fIdx) => (
-                      <div key={fIdx} className="flex items-start gap-2.5 text-xs text-[#333] dark:text-[#DDD]">
-                        <CheckCircle2 className="w-4 h-4 text-[#8C6E2E] dark:text-[#D4AF37] shrink-0 mt-0.5" />
-                        <span className="leading-snug">{feature}</span>
-                      </div>
-                    ))}
-                  </div>
                 </div>
 
                 {/* CTA Button */}
-                <div className="pt-8 mt-8 border-t border-[#EAE4D8] dark:border-[#282218]">
+                <div className="pt-6 mt-6 border-t border-[#EAE4D8] dark:border-[#282218]">
                   <a
                     href="#banquet-inquiry"
                     className={`w-full py-3.5 px-6 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-all ${
